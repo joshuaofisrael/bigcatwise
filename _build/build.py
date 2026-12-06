@@ -238,7 +238,22 @@ def render(p):
                    "".join('<li><a href="%s" rel="noopener">%s</a></li>' % (esc(u), esc(n)) for n, u in p.sources))
     out.append('</main>' + footer(rel) + beacon() + '</body></html>\n')
     # Link to directory URLs (/, blog/, games/...) rather than .../index.html so internal links match the canonicals (24 Oct 2026).
-    return re.sub(r'href="([^"#:]*?)index\.html', lambda m: 'href="%s' % (m.group(1) or "./"), "\n".join(out))
+    page = re.sub(r'href="([^"#:]*?)index\.html', lambda m: 'href="%s' % (m.group(1) or "./"), "\n".join(out))
+    return add_image_policy_links(page)
+
+def add_image_policy_links(page):
+    """Keep the image policy link that sits after every thumbnail card.
+
+    The 22 Nov 2026 HTML pass added it beside tile and read images. The
+    generator owns it now, so a rebuild does not drop the links.
+    """
+    link = ' <a href="/image-policy/" class="image-policy-link">Image policy</a>'
+    def repl(m):
+        block = m.group(0)
+        if "<img" not in block or block.endswith(link):
+            return block
+        return block + link
+    return re.sub(r'<a class="(?:tile|read)"[^>]*>.*?</a>', repl, page)
 
 def cite_box(p, canon):
     title = esc(p.headline or p.h1)
@@ -254,8 +269,25 @@ def cite_box(p, canon):
 def fmt(d):
     return datetime.date.fromisoformat(d).strftime("%-d %B %Y")
 
+def pretty_key(path):
+    """Public URL after Cloudflare strips .html and trailing slashes. /lion and /lion/ are the same page."""
+    if path.endswith("/index.html"):
+        path = path[:-len("index.html")]
+    elif path.endswith(".html"):
+        path = path[:-len(".html")]
+    return path.strip("/")
+
+def assert_unique_pretty_urls():
+    seen = {}
+    for p in PAGES:
+        key = pretty_key(p.path)
+        if key in seen:
+            raise SystemExit("Duplicate public URL /%s from %s and %s. Keep one canonical page." % (key, seen[key], p.path))
+        seen[key] = p.path
+
 def main():
     import content  # noqa: registers pages
+    assert_unique_pretty_urls()
     for p in PAGES:
         dest = os.path.join(ROOT, p.path)
         os.makedirs(os.path.dirname(dest), exist_ok=True)

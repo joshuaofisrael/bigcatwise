@@ -1081,7 +1081,7 @@ post("what-do-jaguars-eat", "What Do Jaguars Eat? Jaguar Diet, Prey and Kill Rat
 post("what-do-leopards-eat", "What Do Leopards Eat? Leopard Diet and Prey Preferences | BigCatWise",
      "Leopards eat impala, bushbuck, duikers, hyraxes, monkeys and even dogs. What scat, kill site and prey preference studies from Africa and Asia show about leopard diet.",
      "What do leopards eat? What the research on leopard diet and prey shows", headline="What do leopards eat?",
-     published="2026-11-01", modified="2026-11-01",
+     published="2026-11-01", modified="2026-12-06", reviewed="2026-11-01",
      lead="Leopards eat an unusually wide range of animals, but they prefer medium sized prey of about 10 to 40 kg, such as impala, bushbuck and common duiker. A review of 33 diet studies from 13 countries found the most preferred prey weight was about 25 kg (Hayward and colleagues, 2006). Where that prey is missing, leopards switch: klipspringers and rock hyraxes in South African mountains, forest antelope and monkeys in the Congo Basin, and domestic dogs in Indian farmland.",
      body='''<section class="card"><h2>A generalist with clear preferences</h2>
 <p>The leopard has the largest range of any big cat, from the Kalahari to the Russian Far East, and its diet reflects that. Researchers describe it as catholic: leopards will take rodents, birds, primates, antelope, wild pigs and livestock. Diet is usually measured by collecting droppings (scats) and identifying the hair and bones inside, by finding carcasses, or by visiting places where a GPS collared leopard stopped for several hours. Comparing what leopards eat with what is available shows that, despite eating almost anything, they do pick some prey over others.</p></section>
@@ -1120,7 +1120,7 @@ post("what-do-leopards-eat", "What Do Leopards Eat? Leopard Diet and Prey Prefer
           ("How big are the animals leopards hunt?", "Leopards prefer prey of 10 to 40 kg, with about 25 kg most preferred (Hayward et al. 2006). In Nagarahole, India, their principal prey averaged 37.6 kg (Karanth and Sunquist 1995)."),
           ("Do leopards eat monkeys?", "Yes. In the Ituri Forest, primates made up 25.4% of identified prey items in leopard scats (Hart et al. 1996), and bonnet macaques were among the few wild prey of leopards in Maharashtra farmland (Athreya et al. 2016)."),
           ("Do leopards eat dogs?", "Where they live near people, they can. In farmland in Maharashtra, India, domestic dogs made up 39% of the prey biomass in leopard scats (Athreya et al. 2016)."),
-          ("Do leopards and tigers eat the same prey?", "They overlap, but in Nagarahole, India, tigers selected prey over 176 kg while leopards focused on prey of 30 to 175 kg (Karanth and Sunquist 1995).")],
+          ("Do leopards and tigers eat the same prey?", 'They overlap, and the size split is large. The Nagarahole figures, including dholes, are in <a href="what-do-tigers-eat.html">what do tigers eat?</a>')],
      related=[("Leopard facts", "leopard.html"), ("Why do leopards drag their kills into trees?", "blog/why-do-leopards-drag-their-kills-into-trees.html"), ("Can leopards live near people?", "blog/can-leopards-live-near-people.html"), ("What do tigers eat?", "blog/what-do-tigers-eat.html"), ("What do jaguars eat?", "blog/what-do-jaguars-eat.html"), ("Research papers", "research/index.html"), ("Blog home", "blog/index.html")],
      sources=[HAYWARD2006, KARANTH1995, MARTINS2010, HART1996, ATHREYA2016, CSG["leopard"]])
 

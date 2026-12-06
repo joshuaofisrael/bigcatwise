@@ -15,12 +15,18 @@ def jump(items):
     return '<p class="jump">Jump to: ' + " | ".join('<a href="#%s">%s</a>' % (i, t) for i, t in items) + '</p>'
 
 # ------------------------------------------------------------------ LION
-add("lion.html", "How Long Do Lions Live? Wild vs Zoo, by Sex | BigCatWise",
-    "Wild male lions rarely pass 12 years and lionesses can reach 16 to 19. Zoo lions may live into their early 20s. Pride, hunting and status too.",
-    "How long do lions live in the wild versus in zoos?",
+# One public URL only. This file is the canonical lion hub: the lifespan
+# article is the lead section, and appearance, pride, hunting, range and
+# status stay on the same page. Do not add lion/index.html or a second
+# general lion species page. Cloudflare already sends /lion/ to /lion
+# (content audit, 6 Dec 2026). assert_unique_pretty_urls() blocks a clash.
+add("lion.html", "Lion Facts: Lifespan, Pride, Hunting and Range | BigCatWise",
+    "The BigCatWise lion guide. Wild males rarely pass 12 years, lionesses can reach 16 to 19, and zoo lions may live into their early 20s. Pride, hunting and range too.",
+    "Lion facts: lifespan, pride life, hunting and range",
     lead="Wild male lions rarely live past 12 years, wild lionesses can reach 16 to 19 years, and lions in zoos may live into their late teens or early 20s. The lion (<i>Panthera leo</i>) is the only truly social big cat. Wild lions live in prides built around related females, mainly in sub-Saharan Africa, with one small population in and around Gir forest in western India. The species is listed as Vulnerable on the IUCN Red List, and the IUCN Cat Specialist Group estimated roughly 22,000 to 25,000 adult and subadult lions in Africa in 2025.",
-    crumbs=[("Species", "compare.html")], headline="How long do lions live in the wild versus in zoos?", modified="2026-11-20", reviewed="2026-11-20",
-    body=jump([("facts", "Quick facts"), ("lifespan", "Lifespan"), ("appearance", "Appearance"), ("pride", "Pride life"), ("hunting", "Hunting"),
+    crumbs=[("Species", "compare.html")], headline="Lion facts", modified="2026-12-06", reviewed="2026-11-20",
+    body='<p>Everything about lions on BigCatWise is on this page, starting with how long they live.</p>' +
+    jump([("facts", "Quick facts"), ("lifespan", "Lifespan"), ("appearance", "Appearance"), ("pride", "Pride life"), ("hunting", "Hunting"),
                ("roar", "Roaring"), ("range", "Where lions live"), ("status", "Status")]) +
     '<div id="facts">' + facts([("Scientific name", "<i>Panthera leo</i>"), ("Weight", "110 to 272 kg (males are much heavier than females)"),
                 ("Head and body length", "137 to 250 cm, plus a 60 to 100 cm tail"),
@@ -82,7 +88,7 @@ add("tiger.html", "Tiger Facts: Size, Stripes, Range & How Many Are Left | BigCa
     "Tiger facts: the largest cat, why stripes are unique, where wild tigers survive, what they hunt and the latest IUCN population estimate.",
     "Tiger facts: size, stripes, range and conservation status",
     lead="The tiger (<i>Panthera tigris</i>) is the largest living cat, weighing 75 to 325 kg depending on population and sex. It is a solitary, mostly forest dwelling ambush hunter found only in Asia, in ten countries from India to the Russian Far East. Listed as Endangered, it numbered an estimated 3,726 to 5,578 wild individuals (excluding cubs) in the latest IUCN assessment.",
-    crumbs=[("Species", "compare.html")], modified="2026-11-02", headline="Tiger facts",
+    crumbs=[("Species", "compare.html")], modified="2026-12-06", reviewed="2026-11-02", headline="Tiger facts",
     body=jump([("facts", "Quick facts"), ("stripes", "Stripes"), ("subspecies", "Subspecies"), ("life", "Daily life"),
                ("hunting", "Hunting"), ("range", "Range"), ("status", "Status")]) +
     '<div id="facts">' + facts([("Scientific name", "<i>Panthera tigris</i>"), ("Weight", "75 to 325 kg"),
@@ -108,7 +114,7 @@ add("tiger.html", "Tiger Facts: Size, Stripes, Range & How Many Are Left | BigCa
 <p>In 2025 the first IUCN Green Status assessment for the tiger rated it Critically Depleted, while also finding that conservation work such as India's Project Tiger (launched in 1973) has prevented even greater losses. Poaching for skins and body parts, loss and fragmentation of forests, prey depletion and conflict with people remain the main threats. See <a href="conservation.html">big cat conservation</a> for how these threats are being tackled.</p></section>''',
     faq=[("Is the tiger the biggest cat?", "Yes. The tiger is the largest living cat species, at 75 to 325 kg, though size varies by population and big male lions can outweigh smaller tigers."),
          ("Are there tigers in Africa?", "No. Wild tigers live only in Asia. Lions, leopards and cheetahs are Africa's big cats."),
-         ("What do tigers eat?", "Mainly large hoofed mammals. A review of 32 prey species found wild boar and sambar deer are significantly preferred, with preferred prey weighing about 60 to 250 kg (Hayward et al. 2012). Chital, gaur and hog deer are also common prey."),
+         ("What do tigers eat?", 'Mostly large hoofed mammals. Wild boar and sambar are among the preferred prey. The weight range, local lists and kill rate are in <a href="blog/what-do-tigers-eat.html">what do tigers eat?</a>'),
          ("How many wild tigers are there?", "The latest IUCN assessment estimated 3,726 to 5,578 wild tigers excluding cubs, with about 3,140 mature individuals.")],
     related=[("Lion facts", "lion.html"), ("Leopard facts", "leopard.html"), ("Snow leopard facts", "snow-leopard.html"),
              ("Why do tigers have stripes?", "blog/why-do-tigers-have-stripes.html"), ("Are tigers nocturnal?", "blog/are-tigers-nocturnal.html"), ("What do tigers eat?", "blog/what-do-tigers-eat.html"), ("Can lions and tigers interbreed?", "blog/can-lions-and-tigers-interbreed.html"), ("How long do big cats live?", "blog/how-long-do-big-cats-live.html")] + SPECIES_REL,
@@ -119,7 +125,7 @@ add("leopard.html", "Leopard Facts: Range, Rosettes, Hunting & Black Panthers | 
     "Leopard facts: the most widespread big cat, how leopards hunt and cache prey in trees, what a black panther is, and why the leopard is Vulnerable.",
     "Leopard facts: range, rosettes, hunting and black panthers",
     lead="The leopard (<i>Panthera pardus</i>) is the most widespread and adaptable big cat, found across much of sub-Saharan Africa and parts of Asia from the Middle East to the Russian Far East. It is a solitary stalker that often hauls kills into trees, and a melanistic (black) leopard is what many people call a black panther. The leopard is listed as Vulnerable on the IUCN Red List.",
-    crumbs=[("Species", "compare.html")], headline="Leopard facts", modified="2026-11-02",
+    crumbs=[("Species", "compare.html")], headline="Leopard facts", modified="2026-12-06", reviewed="2026-11-02",
     body=jump([("facts", "Quick facts"), ("look", "Appearance"), ("black", "Black panthers"), ("hunting", "Hunting"),
                ("range", "Range"), ("status", "Status")]) +
     '<div id="facts">' + facts([("Scientific name", "<i>Panthera pardus</i>"), ("Weight", "17 to 90 kg"),
@@ -127,9 +133,9 @@ add("leopard.html", "Leopard Facts: Range, Rosettes, Hunting & Black Panthers | 
                 ("Litter size", "1 to 4 cubs, after a gestation of 90 to 105 days"), ("Range", "Sub-Saharan Africa and scattered parts of Asia"),
                 ("IUCN Red List", "Vulnerable, assessed 2023")]) + '</div>' +
     '''<section class="card" id="look"><h2>How do you recognise a leopard?</h2>
-<p>Leopards have a pale yellow to golden coat covered in rosettes: rings or broken circles of dark spots. Unlike a jaguar's rosettes, a leopard's usually have no spot in the middle. Leopards are also lighter and longer bodied than jaguars, and they are bigger and stockier than cheetahs, which have solid round spots. Size and colour vary a lot across the leopard's huge range. Our <a href="blog/leopard-vs-jaguar-vs-cheetah.html">leopard vs jaguar vs cheetah guide</a> shows how to tell them apart.</p></section>
+<p>Leopards have a pale yellow to golden coat covered in rosettes: rings or broken circles of dark spots. Unlike a jaguar's rosettes, a leopard's usually have no spot in the middle. Leopards are also lighter and longer bodied than jaguars, and they are bigger and stockier than cheetahs, which have solid round spots. Size and colour vary a lot across the leopard's huge range. Our <a href="blog/leopard-vs-jaguar-vs-cheetah.html">leopard vs jaguar vs cheetah guide</a> and the <a href="which-big-cat-is-it.html#spotted">identification guide</a> show how to tell them apart.</p></section>
 <section class="card" id="black"><h2>What is a black panther?</h2>
-<p>"Black panther" is not a species. It is a common name for a leopard or jaguar with melanism, a genetic variation that produces very dark fur. Look closely in good light and the rosettes are still visible. In Asia and Africa a black panther is a leopard; in the Americas it is a jaguar.</p></section>
+<p>A black leopard is still a leopard. The dark coat is a colour form, and the rosettes can still show in good light. The same nickname is used for a dark jaguar in the Americas. The <a href="which-big-cat-is-it.html#variants">identification guide</a> sets the two cases side by side.</p></section>
 <section class="card" id="hunting"><h2>How do leopards hunt?</h2>
 <p>Leopards stalk to very close range, then attack with a short burst of speed and a powerful swipe of the front paw. They eat an exceptionally wide range of prey, from rock hyraxes of about 4 kg up to eland, and in some areas domestic animals. Leopards are famous for carrying kills up into trees, which keeps the meat away from lions and hyenas. Our post <a href="blog/why-do-leopards-drag-their-kills-into-trees.html">why do leopards drag their kills into trees?</a> covers the research, and <a href="blog/what-do-leopards-eat.html">what do leopards eat?</a> sets out which prey leopards prefer.</p>
 <p>In savannas and woodlands leopards are mainly active between sunset and sunrise, but studies in undisturbed rainforest in Gabon found them largely active by day. Adults are solitary; in African protected areas male home ranges are roughly 30 to 78 km&sup2; and female ranges 15 to 38 km&sup2;, but ranges in the Kalahari have exceeded 2,000 km&sup2;.</p></section>
@@ -139,8 +145,8 @@ add("leopard.html", "Leopard Facts: Range, Rosettes, Hunting & Black Panthers | 
 <p>Despite their adaptability, leopards have vanished from large parts of their historic range. The IUCN Cat Specialist Group recorded an 11 percent reduction in leopard range between 2016 and 2023. In Southeast Asia leopards are gone or functionally gone from most of their range, surviving mainly in Thailand, Myanmar, Malaysia and Java, and populations in North Africa and Arabia are tiny or lost. The Amur leopard survives as a single population in the Russian Far East and neighbouring northeast China after intensive conservation work.</p>
 <p>Threats include habitat loss, prey depletion, retaliatory killing over livestock, illegal trade in skins and parts, and poorly managed trophy hunting. Several leopard subspecies are assessed separately and some, such as the Indochinese leopard, are Critically Endangered.</p></section>''',
     faq=[("Do male leopards kill cubs?", 'Yes. In a long term South African study, killings by males caused almost half of leopard cub deaths with a known cause, usually by males unrelated to the cubs. Female infanticide is rare; see <a href="blog/why-do-male-lions-kill-cubs.html">why do male lions kill cubs?</a>'),
-         ("Is a black panther a separate species?", "No. A black panther is a leopard or jaguar with melanism, a genetic variation causing dark fur. The rosettes are still faintly visible."),
-         ("Why do leopards drag prey into trees?", "Hoisting a kill into a tree keeps it away from lions, hyenas and other competitors so the leopard can feed over several days."),
+         ("Is a black panther a separate species?", 'No. On a leopard it is a dark coat, not a new species. The jaguar case, and how to tell them apart, is in the <a href="which-big-cat-is-it.html#variants">identification guide</a>.'),
+         ("Why do leopards drag prey into trees?", 'Hoisting a kill into a tree keeps it away from lions, hyenas and other competitors so the leopard can feed over several days. How often that happens is in <a href="blog/why-do-leopards-drag-their-kills-into-trees.html">why do leopards drag their kills into trees?</a>'),
          ("Where do leopards live?", "Leopards live across most of sub-Saharan Africa and in scattered parts of Asia, from the Middle East and Caucasus to India, Southeast Asia, China and the Russian Far East.")],
     related=[("Jaguar facts", "jaguar.html"), ("Cheetah facts", "cheetah.html"), ("Snow leopard facts", "snow-leopard.html"),
              ("Leopard vs jaguar vs cheetah", "blog/leopard-vs-jaguar-vs-cheetah.html"), ("Can leopards live near people?", "blog/can-leopards-live-near-people.html"), ("Why do male lions kill cubs?", "blog/why-do-male-lions-kill-cubs.html"), ("How long do big cats live?", "blog/how-long-do-big-cats-live.html")] + SPECIES_REL,
@@ -151,7 +157,7 @@ add("jaguar.html", "Jaguar Facts: Bite, Swimming, Range & Status | BigCatWise",
     "Jaguar facts: the largest cat in the Americas, its skull piercing bite, love of water, rosettes with central spots, range and Near Threatened status.",
     "Jaguar facts: bite, swimming, range and conservation status",
     lead="The jaguar (<i>Panthera onca</i>) is the largest cat in the Americas and the only big cat that regularly kills prey by biting through the skull. It ranges from Mexico to northern Argentina, is a strong swimmer that hunts caiman and fish, and is listed as Near Threatened on the IUCN Red List, with most jaguars living in the Amazon.",
-    crumbs=[("Species", "compare.html")], headline="Jaguar facts", modified="2026-11-02",
+    crumbs=[("Species", "compare.html")], headline="Jaguar facts", modified="2026-12-06", reviewed="2026-11-02",
     body=jump([("facts", "Quick facts"), ("look", "Appearance"), ("bite", "Bite and hunting"), ("water", "Water"),
                ("range", "Range"), ("status", "Status")]) +
     '<div id="facts">' + facts([("Scientific name", "<i>Panthera onca</i>"), ("Weight", "36 to 148 kg"),
@@ -159,7 +165,7 @@ add("jaguar.html", "Jaguar Facts: Bite, Swimming, Range & Status | BigCatWise",
                 ("Litter size", "1 to 4 cubs"), ("Range", "Mexico to northern Argentina"),
                 ("IUCN Red List", "Near Threatened, assessed 2016 (new assessment expected around 2027)")]) + '</div>' +
     '''<section class="card" id="look"><h2>How is a jaguar different from a leopard?</h2>
-<p>Jaguars are stockier and more muscular than leopards, with a massive head, broad chest and a relatively short tail. Their rosettes are larger and usually have one or more dark spots inside, while leopard rosettes are usually empty. Geography is the easiest clue: wild jaguars live only in the Americas and wild leopards only in Africa and Asia. Melanistic jaguars are one of the two animals called "black panthers". Size varies by region, and jaguars in more open habitats tend to be larger.</p></section>
+<p>Jaguars are stockier and more muscular than leopards, with a massive head, broad chest and a relatively short tail. Their rosettes are larger and usually have one or more dark spots inside, while leopard rosettes are usually empty. Geography is the easiest clue: wild jaguars live only in the Americas and wild leopards only in Africa and Asia. Melanistic jaguars are one of the two animals called "black panthers". Size varies by region, and jaguars in more open habitats tend to be larger. The <a href="which-big-cat-is-it.html#spotted">identification guide</a> compares leopard, jaguar and cheetah in one place.</p></section>
 <section class="card" id="bite"><h2>How does a jaguar kill its prey?</h2>
 <p>The IUCN Cat Specialist Group describes the jaguar as the only big cat that regularly kills prey by piercing the skull with its canines. Its big head and robust teeth may be an adaptation for cracking armoured reptiles such as tortoises and river turtles. Jaguars also break the necks of large prey and kill small prey with a blow to the head. Adjusted for its body size, the jaguar has the hardest bite of the big cats in a widely cited study; see <a href="blog/which-big-cat-bites-the-hardest.html">which big cat bites the hardest?</a></p>
 <p>Jaguars are opportunistic generalists: more than 85 prey species have been recorded in their diet, including peccaries, armadillos, capybaras, caiman, deer, turtles and fish. Where cattle ranching overlaps jaguar habitat, cattle can form a large part of the diet, which drives conflict with ranchers. For the diet research, including kill rates in the Pantanal and rainforest prey in Belize, see <a href="blog/what-do-jaguars-eat.html">what do jaguars eat?</a></p></section>
@@ -180,7 +186,7 @@ add("cheetah.html", "Cheetah Facts: Speed, Hunting, Range & Status | BigCatWise"
     "Cheetah facts: how fast cheetahs really run, why they cannot roar, how they hunt by day, where they live and why only about 6,500 mature adults remain.",
     "Cheetah facts: speed, hunting, range and conservation status",
     lead="The cheetah (<i>Acinonyx jubatus</i>) is the fastest land animal, a slender daytime hunter of open country that sprints in short bursts after gazelles and impala. It is not a roaring cat and sits outside the genus <i>Panthera</i>. Listed as Vulnerable on the IUCN Red List (assessed 2021; amended publication 2024), it numbers about 6,517 mature individuals, mostly in southern and eastern Africa, plus a critically endangered remnant in Iran.",
-    crumbs=[("Species", "compare.html")], headline="Cheetah facts", modified="2026-11-20", reviewed="2026-11-20",
+    crumbs=[("Species", "compare.html")], headline="Cheetah facts", modified="2026-12-06", reviewed="2026-11-20",
     body=jump([("facts", "Quick facts"), ("speed", "Speed"), ("body", "Built for speed"), ("hunting", "Hunting"),
                ("social", "Social life"), ("range", "Range"), ("status", "Status")]) +
     '<div id="facts">' + facts([("Scientific name", "<i>Acinonyx jubatus</i>"), ("Weight", "23 to 65 kg"),
@@ -207,9 +213,9 @@ add("cheetah.html", "Cheetah Facts: Speed, Hunting, Range & Status | BigCatWise"
     faq=[("Is a cheetah a big cat?", "In the strict sense no: big cats are the roaring cats of the genus Panthera, and the cheetah belongs to its own genus, Acinonyx. In everyday use the cheetah is usually included as a big cat, as it is on this site."),
          ("Can cheetahs roar?", "No. Cheetahs purr and make chirping and other calls, but they cannot roar."),
          ("What is the top speed of a cheetah?", "The fastest wild hunting run measured with collars was 25.9 m/s, about 93 km/h or 58 mph (Wilson et al. 2013, Botswana). A straight line timing of a captive cheetah reached 29 m/s (Sharp 1997). The IUCN Cat Specialist Group page, checked 20 November 2026, says cheetahs reach speeds up to 29 m/s."),
-         ("Why do cheetahs have black tear marks?", 'Zoos and the Cheetah Conservation Fund describe the marks as reducing sun glare for daytime hunting; Smithsonian phrases this as something the marks may do. It is a hypothesis. See <a href="blog/why-do-cheetahs-have-tear-marks.html">why do cheetahs have black tear marks?</a>'),
-         ("Do lions kill cheetahs?", 'Yes. Lions and spotted hyenas kill cheetah cubs and sometimes adults, and often steal cheetah kills. Cheetahs cope mainly by avoiding them; see <a href="blog/how-do-cheetahs-live-alongside-lions-and-hyenas.html">how cheetahs live alongside lions and hyenas</a>.'),
-         ("Do cheetahs abandon hunts because they overheat?", 'No. Free living cheetahs in Namibia ended chases at about 38.4&deg;C, within their normal daily range. Heat rises more after a kill than during the sprint; see <a href="blog/do-cheetahs-abandon-hunts-because-they-overheat.html">the research summary</a>.'),
+         ("Why do cheetahs have black tear marks?", 'The black lines may cut sun glare, but that is a hypothesis rather than a lab result. See <a href="blog/why-do-cheetahs-have-tear-marks.html">why do cheetahs have black tear marks?</a>'),
+         ("Do lions kill cheetahs?", 'Yes. Cubs, adults and stolen kills are all documented. See <a href="blog/how-do-cheetahs-live-alongside-lions-and-hyenas.html">how cheetahs live alongside lions and hyenas</a>.'),
+         ("Do cheetahs abandon hunts because they overheat?", 'No. Free living cheetahs did not hit the old treadmill heat limit when a chase ended. The temperatures are in <a href="blog/do-cheetahs-abandon-hunts-because-they-overheat.html">the research summary</a>.'),
          ("What is the cheetah's IUCN status?", "Vulnerable, assessed 17 May 2021 (amended Red List publication 2024). Rechecked on iucnredlist.org on 19 November 2026."),
          ],
     related=[("Why do cheetahs have tear marks?", "blog/why-do-cheetahs-have-tear-marks.html"), ("How fast is a cheetah?", "blog/how-fast-is-a-cheetah.html"), ("Leopard vs jaguar vs cheetah", "blog/leopard-vs-jaguar-vs-cheetah.html"), ("Why do so few cheetah cubs survive?", "blog/why-do-so-few-cheetah-cubs-survive.html"), ("Do cheetahs abandon hunts because they overheat?", "blog/do-cheetahs-abandon-hunts-because-they-overheat.html"), ("How do cheetahs live alongside lions and hyenas?", "blog/how-do-cheetahs-live-alongside-lions-and-hyenas.html"), ("Leopard facts", "leopard.html"), ("Lion facts", "lion.html")] + SPECIES_REL,
@@ -220,7 +226,7 @@ add("snow-leopard.html", "Snow Leopard Facts: Adaptations, Range, Diet & Status 
     "Snow leopard facts: how this mountain cat survives at 3,000 to 5,000 m, why it cannot roar, what it eats, where it lives and how many remain.",
     "Snow leopard facts: adaptations, range, diet and status",
     lead="The snow leopard (<i>Panthera uncia</i>) is a big cat of the high mountains of Central and South Asia, usually living between 3,000 and 5,000 m. It has thick smoky grey fur, huge paws and an exceptionally long tail, and unlike its relatives it cannot roar. It is listed as Vulnerable, with the latest estimate at about 7,400 to 8,000 individuals.",
-    crumbs=[("Species", "compare.html")], headline="Snow leopard facts", modified="2026-11-02",
+    crumbs=[("Species", "compare.html")], headline="Snow leopard facts", modified="2026-12-06", reviewed="2026-11-02",
     body=jump([("facts", "Quick facts"), ("adapt", "Adaptations"), ("voice", "Voice"), ("diet", "Diet"),
                ("range", "Range"), ("status", "Status")]) +
     '<div id="facts">' + facts([("Scientific name", "<i>Panthera uncia</i>"), ("Weight", "30 to 50 kg"),
@@ -244,7 +250,7 @@ add("snow-leopard.html", "Snow Leopard Facts: Adaptations, Range, Diet & Status 
 <p>The main threats are retaliatory killing by herders after livestock losses, decline of wild prey through hunting and competition with livestock, and poaching: an estimated 221 to 450 snow leopards have been poached each year since 2008. Conflict reduction methods include predator proof livestock corrals, livestock insurance and vaccination schemes, and community based conservation.</p></section>''',
     faq=[("Is the snow leopard a type of leopard?", "No. Despite the name it is a separate species, Panthera uncia. Genetic studies suggest its closest living relative is the tiger."),
          ("Can snow leopards roar?", "No. Their vocal folds lack the tissue needed for a deep roar, so they yowl and make other calls instead."),
-         ("Do snow leopards have low genetic diversity?", "Yes. Genome studies published in 2025 found snow leopards have the lowest genetic diversity of any big cat, mainly because their population has stayed small over their evolutionary history rather than only because of recent inbreeding."),
+         ("Do snow leopards have low genetic diversity?", 'Yes. Genome studies published in 2025 found the lowest diversity of any big cat. The sample sizes and the reason are in <a href="blog/why-do-snow-leopards-have-low-genetic-diversity.html">why snow leopards have such low genetic diversity</a>.'),
          ("How many snow leopards are there?", "The most recent estimate cited by the IUCN Cat Specialist Group is 7,446 to 7,996 individuals, of which 2,710 to 3,386 are mature adults.")],
     related=[("Tiger facts", "tiger.html"), ("Leopard facts", "leopard.html"), ("Which big cats can roar?", "blog/which-big-cats-can-roar.html"), ("Why do snow leopards have such low genetic diversity?", "blog/why-do-snow-leopards-have-low-genetic-diversity.html"), ("How long do big cats live?", "blog/how-long-do-big-cats-live.html")] + SPECIES_REL,
     sources=[CSG["snow"], WWF["snow"], SLT, SDZ["snow"], PAN["snow"], RL["snow"]], priority="0.9")

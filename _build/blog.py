@@ -1394,6 +1394,9 @@ post("why-do-cheetahs-have-tear-marks", "Why Do Cheetahs Have Black Tear Marks? 
      related=[("Cheetah facts", "cheetah.html"), ("How fast is a cheetah?", "blog/how-fast-is-a-cheetah.html"), ("Leopard vs jaguar vs cheetah", "blog/leopard-vs-jaguar-vs-cheetah.html"), ("Why do so few cheetah cubs survive?", "blog/why-do-so-few-cheetah-cubs-survive.html"), ("Do cheetahs abandon hunts because they overheat?", "blog/do-cheetahs-abandon-hunts-because-they-overheat.html"), ("Big cat behavior", "behavior.html")],
      sources=[NZP["cheetah"], CCF_FACTS, CCF_EYESIGHT, CCF_FACTSHEET, SDZ["cheetah"], CSG["cheetah"]])
 
+import kept_posts  # noqa: E402  HTML articles that were not registered in the builder
+import live_posts  # noqa: E402  articles that were on the live site but missing from this repo
+
 # ---------------------------------------------------------------- BLOG INDEX
 add("blog/index.html", "BigCatWise Blog: Answers to Big Cat Questions | BigCatWise",
     "Sourced answers to big cat questions: which cats roar, why lions live in prides, cheetah speed, tiger territory, leopards in trees and more.",

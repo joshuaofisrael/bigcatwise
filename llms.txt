@@ -19,6 +19,12 @@ Content is general education. Population figures are estimates that change as ne
 - [Big cat FAQ](https://bigcatwise.com/faq.html): Quick, sourced answers to common big cat questions: which cats count as big cats, the biggest and fastest, black panthers, white tigers, roaring and more.
 - [Big cat glossary](https://bigcatwise.com/glossary.html): Plain English definitions of big cat terms: pride, coalition, rosette, melanism, flehmen response, IUCN Red List categories, CITES appendices and more.
 
+## Longer guides
+- [Guides](https://bigcatwise.com/guides/): Longer BigCatWise guides: how big cat population numbers are counted, how species share a landscape, and how coats, voices and bodies set the six species apart.
+- [How big cat numbers are counted](https://bigcatwise.com/guides/how-big-cat-numbers-are-counted.html): Why lion, tiger, leopard, jaguar, cheetah and snow leopard population figures disagree, what mature individuals means, and how to read an estimate.
+- [When big cats share a landscape](https://bigcatwise.com/guides/when-big-cats-share-a-landscape.html): How lions, leopards and cheetahs live in the same African landscapes, how tigers and leopards share forests, and what the studies say about leopards near people.
+- [Coats, voices and bodies](https://bigcatwise.com/guides/coats-voices-and-bodies.html): How to separate lions, tigers, leopards, jaguars, cheetahs and snow leopards by coat, voice, build and social life, using the ranges and studies already cited on BigCatWise.
+
 ## Tools
 - [Which big cat is it? ID guide](https://bigcatwise.com/which-big-cat-is-it.html): Identify any big cat: leopard vs jaguar vs cheetah, snow leopard, tiger and lion compared side by side, plus a region by region guide to which big cats live where.
 - [Big cats by region](https://bigcatwise.com/which-big-cat-is-it.html#by-region): deep links #africa, #asia, #south-asia, #southeast-asia, #east-asia, #central-asia, #middle-east, #americas (also #north-america, #central-america, #south-america), #elsewhere (also #europe, #australia)
@@ -57,6 +63,18 @@ Content is general education. Population figures are estimates that change as ne
 - [Can lions and tigers interbreed?](https://bigcatwise.com/blog/can-lions-and-tigers-interbreed.html): Yes, in captivity. A liger (lion x tigress) grows far larger than either parent; a tigon (tiger x lioness) does not. Why, and why zoos do not breed them.
 - [Which big cat bites the hardest?](https://bigcatwise.com/blog/which-big-cat-bites-the-hardest.html): Skull based studies put tiger and lion canine bite force above 1,500 newtons, but the jaguar bites hardest relative to its size. Bite force compared by species.
 - [Why do cheetahs have black tear marks?](https://bigcatwise.com/blog/why-do-cheetahs-have-tear-marks.html): Cheetah tear marks may cut sun glare for daytime hunts, zoos and CCF say. That is a hypothesis, not a lab proof. How to spot them vs leopard spots.
+- [What do cheetahs eat? What the research on cheetah diet and prey shows](https://bigcatwise.com/blog/what-do-cheetahs-eat.html): Cheetahs mostly eat medium sized antelope such as impala, springbok and gazelles. What a review of 23 diet studies shows about cheetah prey and why.
+- [Why Do Snow Leopards Have Such Long Tails?](https://bigcatwise.com/blog/why-do-snow-leopards-have-long-tails.html): Snow leopards use their long, thick tails for balance on steep rocks and warmth while resting in cold mountains.
+- [How Many Hours Do Lions Sleep?](https://bigcatwise.com/blog/how-many-hours-do-lions-sleep.html): Lions rest for up to 21 hours a day. Why wild lions spend so long lying around, how that differs from sleep, and why males rest longer.
+- [How Do Snow Leopards Survive at High Altitude?](https://bigcatwise.com/blog/how-do-snow-leopards-survive-at-high-altitude.html): Snow leopards cope with thin, cold mountain air using an enlarged nasal cavity, a deep chest, thick fur, a long tail and snowshoe paws.
+- [How Much Does a Leopard Weigh?](https://bigcatwise.com/blog/how-much-does-a-leopard-weigh.html): Leopards weigh roughly 17 to 90 kg depending on sex and region. Typical sizes for males and females, and why published figures differ.
+- [How Do Tigers Mark Their Territory?](https://bigcatwise.com/blog/how-do-tigers-mark-their-territory.html): Learn how tigers communicate with scent marks, scrapes, scratches and sounds, and why these signals matter in the wild.
+- [How Much Does a Tiger Weigh?](https://bigcatwise.com/blog/how-much-does-a-tiger-weigh.html): Adult tigers weigh about 75 to 325 kg. Males are heavier than females, and Amur tigers are much larger than Sumatran tigers.
+- [Do Cheetahs Live in Groups?](https://bigcatwise.com/blog/do-cheetahs-live-in-groups.html): Female cheetahs live alone, but brothers often stay together for life in coalitions of two or three. How cheetah social life works, per the Smithsonian's National Zoo.
+- [How Do Tigers Communicate?](https://bigcatwise.com/blog/how-do-tigers-communicate.html): Discover how tigers communicate through calls, scent marks and body language, and why those signals matter in the wild.
+- [How long is a lion pregnant?](https://bigcatwise.com/blog/how-long-is-a-lion-pregnant.html): A lioness is pregnant for about three and a half to four months and usually has one to four cubs. How lion birth, hiding, nursing and cub survival work.
+- [How much does a lion weigh?](https://bigcatwise.com/blog/how-much-does-a-lion-weigh.html): Adult male lions typically weigh about 330 to 570 pounds and lionesses about 265 to 400 pounds, depending on the source. Sizes, ranges and cub weights explained.
+- [What is a black panther?](https://bigcatwise.com/blog/what-is-a-black-panther.html): A black panther is not a species. It is a leopard or jaguar with a black coat caused by melanism. How it works, where they live and why they are rare.
 
 ## Games (free, no sign up, no personal data collected by us)
 - [Games](https://bigcatwise.com/games/): Free big cat games that teach real facts: identify big cats by their coats, sprint like a cheetah and round up big cats by habitat. No sign up.
@@ -76,10 +94,11 @@ Content is general education. Population figures are estimates that change as ne
 - [Research](https://bigcatwise.com/research/): Peer reviewed big cat papers behind BigCatWise, grouped by topic with full references and DOIs checked on Crossref. A starting point for school reports.
 
 ## Optional
-- [About](https://bigcatwise.com/about.html): About BigCatWise: an independent big cat education site. How we research, source and update our content.
+- [About](https://bigcatwise.com/about.html): About BigCatWise: an independent big cat education site. How we research, source, review and update our guides to lions, tigers, leopards, jaguars, cheetahs and snow leopards.
+- [Editorial policy](https://bigcatwise.com/editorial-policy.html): How BigCatWise writes, reviews and corrects big cat pages: sources, bylines, dates, images, advertising independence and how to challenge a sentence.
 - [Photo credits](https://bigcatwise.com/credits/): Credits and licences for every photo on BigCatWise: source file, photographer, licence and where each image is used. All photos are CC0 or Creative Commons licensed.
 - [Image policy](https://bigcatwise.com/image-policy/): How BigCatWise uses pictures: AI generated photo style illustrations and licensed Wikimedia Commons photographs, and where the Source link under every image leads.
-- [Contact](https://bigcatwise.com/contact.html): Contact the BigCatWise team with questions, corrections or suggestions about our big cat guides. Use the contact form.
+- [Contact](https://bigcatwise.com/contact.html): Contact the BigCatWise team with questions, corrections, photo credit issues or guide ideas. The form on this page is the way to reach the editorial team.
 - [Terms of use](https://bigcatwise.com/terms.html): BigCatWise terms of use: educational information only, use at your own risk, no warranties, limitation of liability, indemnification and Florida law.
 - [Privacy](https://bigcatwise.com/privacy.html): BigCatWise privacy policy: Joshua Israel Ventures LLC is the data controller. What we collect, how contact messages are handled, analytics and your choices.
 - [Disclaimer](https://bigcatwise.com/disclaimer.html): BigCatWise disclaimer: educational information only, not veterinary, medical or safety advice, no warranty, plus our advertising and affiliate disclosure.

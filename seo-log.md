@@ -220,3 +220,10 @@ No GSC or analytics data yet (no verification token, no beacon token).
 - Covered 2026-11-20: https://bigcatwise.com/blog/how-fast-is-a-cheetah.html | How fast is a cheetah? 93 km/h in the wild, 29 m/s on a straight run | PR #16 a1100ed | gate 0 held | 200 | IndexNow 200
 - Also 200 and in the same IndexNow batch: cheetah.html, faq.html, behavior.html, blog/how-long-do-big-cats-live.html, blog/, games/cheetah-burst/, teachers/big-cat-worksheets.html, teachers/cheetah-worksheet-3rd-grade.html, research/, llms.txt.
 - Still queued for the next MWF run: standalone page "How long do lions live (wild vs zoo)?" Do not treat the lion species upgrade as that new URL.
+
+## 2026-12-07 — AdSense readiness content pass
+- About expanded (about 940 words of page copy). New editorial policy at editorial-policy.html, linked in the footer and from About, Contact and Corrections. Contact page keeps the existing FormSubmit form and adds original notes on what the form is for.
+- Three long guides, linked from the home page and from guides/: how big cat numbers are counted (about 2,020 words), when big cats share a landscape (about 2,320 words), coats, voices and bodies (about 1,810 words). Figures are only ones already used on the site.
+- Sitemap now includes indexable HTML that had been left out of the builder (seven existing posts plus five that were live but missing from the repo). check.py flags any indexable HTML missing from sitemap.xml. 404.html stays noindex.
+- Privacy hosting line now says Cloudflare Pages. Analytics and advertising sections were not rewritten. Cloudflare beacon token, GA4 id in consent.js, and the empty ads.txt file are unchanged. No AdSense script added.
+- check.py: 0 problems. legal_gate: 0 held. Not deployed.

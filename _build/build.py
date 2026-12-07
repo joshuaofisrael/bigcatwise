@@ -29,7 +29,7 @@ NAV = [("index.html", "Home"), ("lion.html", "Lion"), ("tiger.html", "Tiger"), (
        ("jaguar.html", "Jaguar"), ("cheetah.html", "Cheetah"), ("snow-leopard.html", "Snow Leopard"),
        ("which-big-cat-is-it.html", "ID Guide"), ("compare.html", "Compare"), ("behavior.html", "Behavior"), ("habitats.html", "Habitats"),
        ("conservation.html", "Conservation"), ("faq.html", "FAQ"), ("glossary.html", "Glossary"),
-       ("blog/index.html", "Blog"), ("games/index.html", "Games"), ("teachers/index.html", "Teachers"), ("contact.html", "Contact")]
+       ("blog/index.html", "Blog"), ("guides/index.html", "Guides"), ("games/index.html", "Games"), ("teachers/index.html", "Teachers"), ("contact.html", "Contact")]
 
 LOGO = ('<svg role="img" width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><title>BigCatWise logo</title>'
         '<path d="M12 26 L14 6 L28 18 Q32 17 36 18 L50 6 L52 26 Q56 34 52 44 Q46 58 32 58 Q18 58 12 44 Q8 34 12 26Z" fill="#f0a830"/>'
@@ -65,7 +65,7 @@ def footer(rel):
             '<p>%s: original educational content about lions, tigers, leopards, jaguars, cheetahs and snow leopards. Text and drawings are original; photos are credited on our photo credits page, and some are AI generated.</p>'
             '<p class="flinks"><a href="%sterms.html">Terms of use</a> | <a href="%sprivacy.html">Privacy</a> | <a href="%sdisclaimer.html">Disclaimer</a> | '
             '<a href="%sdisclaimer.html#affiliate">Advertising disclosure</a> | <a href="%scopyright.html">Copyright and takedown</a> | <a href="%scorrections.html">Corrections</a> | '
-            '<a href="%scontact.html">Contact</a> | <a href="%sabout.html">About</a> | <a href="%scredits/">Photo credits</a> | <a href="%simage-policy/">Image policy</a> | <a href="/privacy.html#google-analytics" data-consent-open>Cookie settings</a></p></footer>') % (SITE, rel, rel, rel, rel, rel, rel, rel, rel, rel, rel)
+            '<a href="%scontact.html">Contact</a> | <a href="%sabout.html">About</a> | <a href="%seditorial-policy.html">Editorial policy</a> | <a href="%scredits/">Photo credits</a> | <a href="%simage-policy/">Image policy</a> | <a href="/privacy.html#google-analytics" data-consent-open>Cookie settings</a></p></footer>') % (SITE, rel, rel, rel, rel, rel, rel, rel, rel, rel, rel, rel)
 
 def header(rel, current):
     links = []

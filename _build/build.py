@@ -113,6 +113,18 @@ PAGES = []
 def add(*a, **k):
     p = Page(*a, **k); PAGES.append(p); return p
 
+def consent_head():
+    """Advanced Consent Mode v2. gtag.js loads on every page. Region default is first.
+    Analytics storage is denied in the EEA, UK and Switzerland until Accept, and granted
+    elsewhere unless a stored Decline is applied before config. Ads storage stays denied."""
+    return ('<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+            'gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",region:%s,wait_for_update:500});'
+            'gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"granted"});'
+            'try{var c=localStorage.getItem("mtm-analytics-consent");if(c==="denied")gtag("consent","update",{analytics_storage:"denied"});else if(c==="granted")gtag("consent","update",{analytics_storage:"granted"});}catch(e){}'
+            'gtag("js",new Date());gtag("config","%s");'
+            '</script><script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>'
+            '<script defer src="/consent.js"></script>') % (CONSENT_REGIONS, GA4_ID, GA4_ID)
+
 def render(p):
     depth = p.path.count("/")
     rel = "../" * depth
@@ -121,12 +133,8 @@ def render(p):
     canon = url_for(p.path)
     head = ['<!doctype html><html lang="en"><head><meta charset="utf-8">',
             '<meta name="viewport" content="width=device-width,initial-scale=1">']
-    # Google Consent Mode v2 defaults: denied in EEA/UK/CH, granted elsewhere; set before AdSense. GA4 (GA4_ID, also in /consent.js) is opt-in everywhere.
-    head.append('<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
-                'gtag("consent","default",{ad_storage:"denied",analytics_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",wait_for_update:500,region:%s});'
-                'gtag("consent","default",{ad_storage:"granted",analytics_storage:"granted",ad_user_data:"granted",ad_personalization:"granted"});'
-                '</script><script defer src="/consent.js"></script>' % CONSENT_REGIONS)
-    # gtag.js and gtag config load only from /consent.js after the visitor accepts the opt-in banner (SnakeWise protocol).
+    # Consent defaults, any stored choice, and gtag config are queued before gtag.js runs. Ads storage stays denied.
+    head.append(consent_head())
     # AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
     if GSC_TOKEN and p.path == "index.html":
         head.append('<meta name="google-site-verification" content="%s">' % esc(GSC_TOKEN))

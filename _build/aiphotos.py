@@ -45,6 +45,11 @@ AI = {
  "blog/can-lions-and-tigers-interbreed.html": dict(slug="lion-mane-portrait", alt="A male lion with a full dark mane resting in the shade of a tree", cap="Generic AI-generated image of a lion. It does not show a liger or tigon, which only exist in captivity."),
  "blog/which-big-cat-bites-the-hardest.html": dict(slug="jaguar-rainforest", alt="A jaguar resting on a mossy branch in dense rainforest", cap="AI-generated image."),
  "blog/why-do-cheetahs-have-tear-marks.html": dict(slug="cheetah-mound", alt="A cheetah standing on a termite mound, face in profile with black tear marks from eye to mouth", cap="AI-generated image."),
+ "blog/do-cheetahs-live-in-groups.html": dict(slug="cheetah-cubs", alt="A cheetah mother resting in dry grass with three cubs"),
+ "blog/how-do-tigers-communicate.html": dict(slug="tiger-territory", alt="A tiger scent marking a tree trunk in a green forest"),
+ "blog/how-long-is-a-lion-pregnant.html": dict(slug="lion-cubs-play", alt="Two lion cubs playing together in green grass"),
+ "blog/how-much-does-a-lion-weigh.html": dict(slug="lions-shade", alt="A pride of lions resting in the shade of a tree on the savanna"),
+ "blog/what-is-a-black-panther.html": dict(slug="leopard-branch", alt="A leopard resting on a tree branch"),
 }
 # Second AI image for an article, added partway through the body (Joshua's rule, 2 Nov 2026: hero plus a second
 # image where it makes sense). Same file and caption convention as AI; placed at its own `after` position.
@@ -115,10 +120,12 @@ def _insert_after(body, n, fig):
 
 def insert_ai(body, path, rel):
     p = AI.get(path)
-    body = _insert_after(body, p.get("after", 2), _fig_html(p, rel)) if p else body
+    # Skip when the article body already includes this figure (recovered posts keep the hero at the top).
+    if p and ("ai-" + p["slug"] + "-") not in body:
+        body = _insert_after(body, p.get("after", 2), _fig_html(p, rel))
     # second, optional AI image further down the article (Joshua's rule, 2 Nov 2026)
     p2 = AI2.get(path)
-    if p2:
+    if p2 and ("ai-" + p2["slug"] + "-") not in body:
         body = _insert_after(body, p2.get("after", 6), _fig_html(p2, rel))
     return body
 

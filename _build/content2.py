@@ -23,7 +23,7 @@ add("compare.html", "Big Cat Comparison Table: Size, Range, Status & Population 
     "Compare lions, tigers, leopards, jaguars, cheetahs and snow leopards side by side: weight, length, range, habitat, social life, roaring, IUCN status and numbers.",
     "Big cat comparison: size, range, status and population",
     lead="The tiger is the largest big cat, the lion is the only social one, the leopard has the widest range, the jaguar is the only big cat in the Americas, the cheetah is the fastest, and the snow leopard lives highest. The table below compares all six on size, range, habitat, social life, voice, IUCN Red List status and the latest population estimates.",
-    modified="2026-11-02", headline="Big cat comparison table",
+    modified="2026-12-07", headline="Big cat comparison table",
     body=jump([("table", "Comparison table"), ("biggest", "Biggest"), ("which-roar", "Which roar"), ("tell-apart", "Spotted cats"), ("status", "Status ranking"), ("definition", "What is a big cat")]) +
     '<section class="card" id="table"><h2>Big cat comparison table</h2><p>Weights and lengths are the full ranges listed by the IUCN SSC Cat Specialist Group for each species, covering both sexes and all populations. Tap a species name for its full profile.</p>' + table +
     '<p class="note">Population figures come from the most recent IUCN Cat Specialist Group summaries cited on each species page. They are estimates with wide uncertainty, and the counting methods differ between species, so compare them with care. For how long each species lives in the wild and in zoos, see <a href="blog/how-long-do-big-cats-live.html">how long do big cats live?</a></p></section>' +
@@ -36,7 +36,7 @@ add("compare.html", "Big Cat Comparison Table: Size, Range, Status & Population 
 <li><b>Leopard:</b> rosettes usually without a central spot, medium build; Africa and Asia only.</li>
 <li><b>Jaguar:</b> larger rosettes usually with spots inside, stocky build, big head, shorter tail; Americas only.</li>
 <li><b>Snow leopard:</b> smoky grey coat, very long thick tail, high mountains of Asia.</li></ul>
-<p>Full guides: <a href="which-big-cat-is-it.html">which big cat is it? ID guide</a> and <a href="blog/leopard-vs-jaguar-vs-cheetah.html">leopard vs jaguar vs cheetah</a>.</p></section>
+<p>Full guides: <a href="which-big-cat-is-it.html">which big cat is it? ID guide</a>, <a href="blog/leopard-vs-jaguar-vs-cheetah.html">leopard vs jaguar vs cheetah</a>, and the longer read <a href="guides/coats-voices-and-bodies.html">coats, voices and bodies</a>.</p></section>
 <section class="card" id="status"><h2>Which big cat is most endangered?</h2>
 <p>On the IUCN Red List the tiger is the only one of the six listed as Endangered at species level. Lion, leopard, cheetah and snow leopard are Vulnerable, and the jaguar is Near Threatened. Species level labels hide serious local crises, though: the Asiatic cheetah in Iran and the Indochinese leopard are Critically Endangered, and the northern lion subspecies is Endangered. See <a href="conservation.html">big cat conservation</a> and <a href="blog/how-many-big-cats-are-left.html">how many big cats are left</a>.</p></section>
 <section class="card" id="definition"><h2>What counts as a big cat?</h2>
@@ -91,7 +91,7 @@ add("habitats.html", "Where Do Big Cats Live? Habitats & Range by Species | BigC
     "Where lions, tigers, leopards, jaguars, cheetahs and snow leopards live: continents, habitats from rainforest to 5,000 m mountains, and which species share ranges.",
     "Where do big cats live? Habitats and range by species",
     lead="Big cats live in Africa, Asia and the Americas. Africa has lions, leopards and cheetahs; Asia has tigers, leopards, snow leopards, a few lions in India and a handful of cheetahs in Iran; the Americas have only the jaguar. Their habitats run from savanna and desert to rainforest, mangroves and mountains above 5,000 m.",
-    headline="Big cat habitats",
+    modified="2026-12-07", headline="Big cat habitats",
     body=jump([("continents", "By continent"), ("types", "By habitat"), ("elevation", "Elevation"), ("shared", "Shared ranges"), ("shrinking", "Shrinking ranges")]) +
     '''<section class="card" id="continents"><h2>Which big cats live on each continent?</h2>
 <div class="tablewrap"><table><thead><tr><th>Region</th><th>Big cats</th></tr></thead><tbody>
@@ -117,7 +117,7 @@ add("habitats.html", "Where Do Big Cats Live? Habitats & Range by Species | BigC
 <li>Cheetahs have been recorded up to 4,000 m on Mount Kenya.</li>
 <li>Jaguars are mostly below 1,000 m, but have been reported up to 3,800 m.</li></ul></section>
 <section class="card" id="shared"><h2>Where do big cats share territory?</h2>
-<p>In much of eastern and southern Africa, lions, leopards and cheetahs live side by side. Lions are dominant: they steal kills and kill cubs of the other two, so leopards cache food in trees and cheetahs hunt by day and often do best where lions are scarce, including on farmland. In parts of India and Nepal, tigers and leopards share forests, with leopards tending to use edges and areas near villages. In the Himalayas, leopards and snow leopards can meet where forests give way to open alpine slopes.</p></section>
+<p>In much of eastern and southern Africa, lions, leopards and cheetahs live side by side. Lions are dominant: they steal kills and kill cubs of the other two, so leopards cache food in trees and cheetahs hunt by day and often do best where lions are scarce, including on farmland. In parts of India and Nepal, tigers and leopards share forests, with leopards tending to use edges and areas near villages. In the Himalayas, leopards and snow leopards can meet where forests give way to open alpine slopes. The longer account, including the farmland studies, is <a href="guides/when-big-cats-share-a-landscape.html">when big cats share a landscape</a>.</p></section>
 <section class="card" id="shrinking"><h2>How much of their range have big cats lost?</h2>
 <p>All six species occupy only part of their former ranges. Less than 7 percent of the tiger's original range remains; lions held about 6 percent of their historical range in 2025; and cheetahs are confined to around 9 percent of theirs. Leopard range shrank by 11 percent between 2016 and 2023 alone. Read <a href="conservation.html">big cat conservation</a> for the causes.</p></section>''',
     related=SP + [("Which big cat is it? ID guide", "which-big-cat-is-it.html"), ("Big cat behavior", "behavior.html"), ("Compare big cats", "compare.html")],
@@ -128,7 +128,7 @@ add("conservation.html", "Big Cat Conservation: Status, Threats & What Helps | B
     "Big cat conservation explained: IUCN Red List status for all six species, latest population estimates, the main threats, and the measures that actually help.",
     "Big cat conservation: status, threats and what helps",
     lead="All six big cats covered here are declining or depend on ongoing protection. On the IUCN Red List the tiger is Endangered; the lion, leopard, cheetah and snow leopard are Vulnerable; and the jaguar is Near Threatened. The main threats are loss of habitat and prey, killing in conflicts over livestock, and poaching for the illegal wildlife trade.",
-    modified="2026-10-24", headline="Big cat conservation",
+    modified="2026-12-07", headline="Big cat conservation",
     body=jump([("status", "Status table"), ("threats", "Threats"), ("helps", "What helps"), ("cites", "Trade protection"), ("you", "How you can help")]) +
     '''<section class="card" id="status"><h2>Conservation status of each big cat</h2>
 <div class="tablewrap"><table><thead><tr><th>Species</th><th>IUCN Red List (year assessed)</th><th>Population estimate</th><th>Trend notes</th></tr></thead><tbody>
@@ -139,7 +139,7 @@ add("conservation.html", "Big Cat Conservation: Status, Threats & What Helps | B
 <tr><td><a href="snow-leopard.html">Snow leopard</a></td><td>Vulnerable (assessed 2016)</td><td>7,446 to 7,996 (2,710 to 3,386 mature)</td><td>Further decline of about 10% projected</td></tr>
 <tr><td><a href="jaguar.html">Jaguar</a></td><td>Near Threatened (assessed 2016)</td><td>57,000 to 64,000 in Amazonia (about 89% of the total)</td><td>Most of 34 subpopulations Endangered or Critically Endangered</td></tr>
 </tbody></table></div>
-<p class="note">Figures are taken from IUCN SSC Cat Specialist Group summaries; see each species page for detail. Red List categories and assessment years were checked on iucnredlist.org on 24 October 2026. A new global jaguar assessment is expected around 2027.</p></section>
+<p class="note">Figures are taken from IUCN SSC Cat Specialist Group summaries; see each species page for detail. Red List categories and assessment years were checked on iucnredlist.org on 24 October 2026. A new global jaguar assessment is expected around 2027. For how to read a total, a mature count and a missing leopard number side by side, see <a href="guides/how-big-cat-numbers-are-counted.html">how big cat numbers are counted</a>.</p></section>
 <section class="card" id="threats"><h2>What are the biggest threats to big cats?</h2>
 <ol><li><b>Habitat loss and fragmentation.</b> Farms, plantations, roads and settlements break habitat into islands too small for viable populations, and cut the corridors cats use to move between them.</li>
 <li><b>Prey depletion.</b> Snaring and hunting for bushmeat, and competition with livestock, empty landscapes of the animals big cats eat, even inside protected areas.</li>
@@ -273,11 +273,11 @@ tiles = "".join('<a class="tile" href="%s">%s<h3>%s</h3><p>%s</p></a>' % (t[0], 
  ("cheetah.html", "Cheetah", "The fastest land animal"), ("snow-leopard.html", "Snow leopard", "Ghost of the mountains"),
  ("which-big-cat-is-it.html", "Which big cat is it?", "ID guide and big cats by region"), ("compare.html", "Compare all six", "Size, range, status, numbers"), ("behavior.html", "Behavior", "Hunting, prides, roaring"),
  ("habitats.html", "Habitats", "Where each species lives"), ("conservation.html", "Conservation", "Threats and what helps"),
- ("games/index.html", "Big cat games", "Three free fact based games"), ("teachers/index.html", "For teachers", "Free printables and lesson plans"), ("research/index.html", "Research", "The papers behind our facts"), ("faq.html", "FAQ and myths", "Quick answers"), ("glossary.html", "Glossary", "Terms explained"), ("blog/index.html", "Blog", "Answers to big cat questions")])
+ ("guides/index.html", "Longer guides", "Counts, shared landscapes, coats and voices"), ("games/index.html", "Big cat games", "Three free fact based games"), ("teachers/index.html", "For teachers", "Free printables and lesson plans"), ("research/index.html", "Research", "The papers behind our facts"), ("faq.html", "FAQ and myths", "Quick answers"), ("glossary.html", "Glossary", "Terms explained"), ("blog/index.html", "Blog", "Answers to big cat questions")])
 posts = "".join('<a class="tile" href="blog/%s">%s<h3>%s</h3></a>' % (p.path.split("/")[1], post_thumb(p.path), p.headline or p.h1) for p in reversed(POSTS))
 add("index.html", "BigCatWise: Big Cat Facts on Lions, Tigers, Leopards & More",
     "BigCatWise is a sourced guide to big cats: lions, tigers, leopards, jaguars, cheetahs and snow leopards. Species facts, behavior, habitats and conservation.",
-    "Big cat facts: lions, tigers, leopards, jaguars, cheetahs and snow leopards", kind="home",
+    "Big cat facts: lions, tigers, leopards, jaguars, cheetahs and snow leopards", kind="home", modified="2026-12-07",
     body='''<section class="hero">{photo}<p class="lead">BigCatWise is a free, plain English guide to the world's big cats. It covers what each species looks like, how it hunts and lives, where it is found and how it is faring in the wild, with sources from the IUCN Cat Specialist Group, leading zoos, conservation groups and peer reviewed research.</p>
 <a class="btn" href="compare.html">Compare all six big cats</a> <a class="btn alt" href="which-big-cat-is-it.html">Which big cat is it?</a> <a class="btn" href="games/">Play big cat games</a></section>
 <div class="grid">''' + tiles + '''</div>
@@ -289,25 +289,84 @@ add("index.html", "BigCatWise: Big Cat Facts on Lions, Tigers, Leopards & More",
 <li>The <a href="cheetah.html">cheetah</a> is the fastest land animal; wild cheetahs have been measured at 93 km/h.</li>
 <li>The <a href="snow-leopard.html">snow leopard</a> lives at 3,000 to 5,000 m and cannot roar.</li>
 <li>All six are listed on the IUCN Red List as Near Threatened or worse. See <a href="conservation.html">conservation</a>.</li></ul></section>
+<section class="card" id="guides"><h2>Longer guides</h2>
+<p>Species pages answer "what is this animal?" Blog posts answer one question. The <a href="guides/">guides</a> stay with a subject long enough to show how the pieces fit.</p>
+<ul>
+<li><a href="guides/how-big-cat-numbers-are-counted.html">How big cat numbers are counted</a> explains why a tiger total and a cheetah total are not the same kind of figure, and why the leopard has no global headcount.</li>
+<li><a href="guides/when-big-cats-share-a-landscape.html">When big cats share a landscape</a> follows lions, leopards and cheetahs across the same African ground, and tigers and leopards where people farm.</li>
+<li><a href="guides/coats-voices-and-bodies.html">Coats, voices and bodies</a> sorts the six species by marks, calls and build, and says what a single photo still cannot prove.</li>
+</ul></section>
 <section class="card"><h2>Latest from the blog</h2><div class="grid">''' + posts + '''</div></section>''',
     priority="1.0")
 
 # ------------------------------------------------------------------ TRUST PAGES
 add("about.html", "About BigCatWise: Who We Are & How We Write | BigCatWise",
-    "About BigCatWise: an independent big cat education site. How we research, source and update our content.",
-    "About BigCatWise", kind="page", headline="About", modified="2026-10-24",
-    lead="BigCatWise is an independent educational website about the world's big cats.",
-    body='''<section class="card"><h2>What we cover</h2><p>We explain the biology, behavior, habitats and conservation of six species: the lion, tiger, leopard, jaguar, cheetah and snow leopard. Our aim is clear, accurate, answer first pages that are useful to students, teachers, travellers and anyone curious about big cats.</p></section>
-<section class="card"><h2>How we write and source</h2><p>All text on this site is original. Photos are credited on our <a href="credits/">photo credits</a> page, and some images are AI generated photo style pictures of typical big cats and habitats (see <a href="credits/#ai-images">AI generated images</a>). Facts and figures are drawn from reputable sources, principally the IUCN SSC Cat Specialist Group and IUCN Red List, Smithsonian's National Zoo and Conservation Biology Institute, San Diego Zoo Wildlife Alliance, WWF, Panthera, the Snow Leopard Trust and peer reviewed research. Each page lists its sources and shows when it was last updated. We do not claim field expertise we do not have, and we do not invent statistics.</p>
-<p>Wild population estimates change as new surveys are published. If you spot something out of date or wrong, please <a href="contact.html">tell us</a> and we will check and correct it.</p></section>
-<section class="card"><h2>Who runs BigCatWise</h2><p>BigCatWise is an independent educational website. Legal details about the site owner are in our <a href="terms.html">terms of use</a>. The site uses Google AdSense advertising, and has no affiliate links at present. See our <a href="privacy.html#advertising">privacy policy</a> and <a href="disclaimer.html#affiliate">disclaimer</a> for details.</p></section>''',
-    related=[("Contact", "contact.html"), ("Terms of use", "terms.html"), ("Privacy", "privacy.html"), ("Disclaimer", "disclaimer.html"), ("Compare big cats", "compare.html")], priority="0.4")
+    "About BigCatWise: an independent big cat education site. How we research, source, review and update our guides to lions, tigers, leopards, jaguars, cheetahs and snow leopards.",
+    "About BigCatWise", kind="page", headline="About", modified="2026-12-07", reviewed="2026-12-07", cite=True,
+    lead="BigCatWise is an independent educational website about six wild cats: the lion, the tiger, the leopard, the jaguar, the cheetah and the snow leopard. The pages are written so a student, a teacher, or a curious reader can see the answer first and the source underneath it.",
+    body='''<section class="card"><h2>What this site is for</h2>
+<p>Big cat facts travel fast, and a lot of them travel without a source. A speed becomes a round number. A population becomes a single integer. A black coat becomes a new species. BigCatWise exists to slow that down. Each page starts with the question a reader actually asked, answers it in plain language, and lists the zoo pages, Cat Specialist Group profiles, Red List assessments and peer reviewed papers the answer came from.</p>
+<p>The site is not a tour company, a sanctuary, or a place to ask whether a particular animal is safe to approach. Big cats kill and badly injure people. Nothing here is handling advice, veterinary advice, or a plan for keeping a cat. That limit is written out in the <a href="disclaimer.html">disclaimer</a>.</p></section>
+<section class="card"><h2>The library</h2>
+<p>Six species pages carry the core profile: name, size, where the animal lives, how it hunts, how it raises young, and where the population stands. The <a href="compare.html">comparison table</a> puts those profiles on one grid so a weight, a range and a Red List label can be read together. <a href="behavior.html">Behavior</a>, <a href="habitats.html">habitats</a> and <a href="conservation.html">conservation</a> are the cross species chapters. The <a href="which-big-cat-is-it.html">ID guide</a> is for the reader holding a photo and trying not to call a jaguar a leopard.</p>
+<p>The <a href="blog/">blog</a> is where one question gets a full article: what a roar is made of, why a leopard hauls food into a tree, how often a lion hunt works. The <a href="guides/">guides</a> are longer. They are for the reader who wants the method, not only the headline: how a population number is built, how several cats share one landscape, and how coat, voice and body sort the six species. The <a href="faq.html">FAQ</a> and the <a href="glossary.html">glossary</a> are the short doors into the same material.</p>
+<p>Teachers get printable fact sheets, worksheets and lesson outlines on the <a href="teachers/">teachers</a> pages, tied to the same sources as the articles. The <a href="research/">research</a> page lists papers by topic so a student can leave this site and read the study. Three small <a href="games/">games</a> reuse facts already published here. They store a best score in the player's own browser and do not ask for an account.</p></section>
+<section class="card"><h2>How a page is made</h2>
+<p>A page begins as a question, not as a keyword pile. We look for a primary account: a Cat Specialist Group species page, a Red List assessment, a paper, or a zoo profile that states the fact in its own words. Numbers are copied as ranges when the source gives a range. If two careful sources disagree by a small margin, the page says so instead of averaging them into a false precision. The lion weight article is an example: three organisations print slightly different bands, and the article keeps the bands.</p>
+<p>We do not invent statistics, quotations, or eyewitness detail to fill a thin paragraph. If the leopard has no reliable global population, the page says there is no reliable global population. If a cheetah's tear marks are described as a glare shield by zoos but have not been measured in an experiment, the page calls that a hypothesis. Wild counts change when new surveys are published. The page date changes when we change the page.</p>
+<p>Every article shows who signed it, which is the BigCatWise team, and when it was published, updated and reviewed. There is no personal byline. We do not publish staff biographies or credentials we do not have, and we do not borrow the authority of the organisations we cite. Citing the Cat Specialist Group is not the same thing as working for it. The <a href="editorial-policy.html">editorial policy</a> is the full version of this rule, including what review means on a page that has no outside reviewer.</p></section>
+<section class="card"><h2>Pictures</h2>
+<p>Some photographs are real animals from Wikimedia Commons, public domain or Creative Commons, credited under the photo and on the <a href="credits/">photo credits</a> page. Other pictures are AI generated photo style illustrations of typical cats and places. Each of those carries a small "AI-generated image." label and a source link to the <a href="image-policy/">image policy</a>. They are not photographs of a named animal, a named person, or a news event. A fact never comes from the picture. If the picture and the paragraph disagree, the paragraph and its sources win, and the picture should be fixed.</p></section>
+<section class="card"><h2>Corrections and independence</h2>
+<p>If a sentence is wrong, the <a href="contact.html">contact form</a> is the way in. Say which page, which sentence, and which source you are holding. We check that source, change the page if the source supports the change, and move the updated date. A significant factual fix gets a short note. The <a href="corrections.html">corrections policy</a> is the procedure. We do not argue with a reader by inventing a new number.</p>
+<p>The site uses Google AdSense advertising, and has no affiliate links at present. Advertising does not choose the sources, the headlines, or which uncertainty we leave in a sentence. See the <a href="privacy.html#advertising">privacy policy</a> and the <a href="disclaimer.html#affiliate">advertising disclosure</a>.</p></section>
+<section class="card"><h2>Who runs the site</h2>
+<p>BigCatWise is the name of this publication. Legal details about the owner, including the company behind the name, are on the <a href="terms.html">terms of use</a> and the other legal pages, not in the articles. Questions about a page, a photo credit, or a classroom handout come through the contact form. Questions about privacy can also use the address printed on the privacy policy, which is the only place that address belongs.</p></section>''',
+    related=[("Editorial policy", "editorial-policy.html"), ("Contact", "contact.html"), ("Corrections policy", "corrections.html"), ("Compare big cats", "compare.html"), ("Guides", "guides/")], priority="0.5")
+
+add("editorial-policy.html", "Editorial Policy | BigCatWise",
+    "How BigCatWise writes, reviews and corrects big cat pages: sources, bylines, dates, images, advertising independence and how to challenge a sentence.",
+    "Editorial policy", kind="page", headline="Editorial policy", modified="2026-12-07", reviewed="2026-12-07", cite=True,
+    lead="This page is how BigCatWise decides what gets published. It names the editorial team, says what a review on this site actually is, and tells you how to challenge a sentence.",
+    body='''<section class="card"><h2>What we publish</h2>
+<p>BigCatWise publishes educational pages about six wild cats: lion, tiger, leopard, jaguar, cheetah and snow leopard. That includes species profiles, comparisons, behaviour and habitat explainers, conservation summaries, a question and answer blog, longer guides, a glossary, classroom printables, a short research list and three fact based games. We do not publish news rumours, product reviews, or instructions for approaching, catching, keeping or treating a big cat.</p>
+<p>A page should be useful to someone who does not already know the field. It should also be checkable by someone who does. Those two aims are why answers come first and sources sit at the bottom, with a date a reader can compare to the source.</p></section>
+<section class="card" id="authors"><h2>Who writes</h2>
+<p>Pages are written by the BigCatWise editorial team. The byline on an article says that, and it does not name a person. We do not add personal biographies, academic titles, or field credentials. We do not have a roster of outside specialists to list, and we will not invent one to make the page look more authoritative.</p>
+<p>The organisations named on a page, including the IUCN SSC Cat Specialist Group, the IUCN Red List, zoos, WWF, Panthera and the Snow Leopard Trust, are sources. They are not authors, partners, or reviewers of BigCatWise. A link is a citation, not an affiliation.</p></section>
+<section class="card" id="review"><h2>Who reviews, and what the reviewed date means</h2>
+<p>The same editorial team reviews a page before it is published and when it is substantially changed. Review here means a check against the sources printed on that page: does the sentence say what the source says, are the units the same, is a range still a range, and is a guess labelled as a guess? It does not mean a second, independent scientist has signed the page. There is no external reviewer to name.</p>
+<p>The "Last reviewed" date is the date of that check. The "Last updated" date moves when the words change. A review that finds nothing to change can share a date with the update, or it can be the later of the two. If those dates are old, the page is not claiming to have been rechecked yesterday.</p></section>
+<section class="card"><h2>What a factual sentence needs</h2>
+<p>Every factual claim should be traceable to a source on the page. Acceptable sources are the ones we can open: Cat Specialist Group species accounts, Red List assessments, peer reviewed papers, and pages from established zoos and conservation groups. A blog post on this site can be the explanation, but the number inside it still needs the outside source.</p>
+<p>We do not fill gaps. No global leopard total means the page says so. A disagreement between a zoo page and another zoo page stays visible. A popular claim that the sources treat as a hypothesis, such as the purpose of a cheetah's tear marks, stays a hypothesis. We do not invent quotations, sample sizes, or "studies show" sentences with no study.</p>
+<p>Population figures are estimates. The guide <a href="guides/how-big-cat-numbers-are-counted.html">how big cat numbers are counted</a> is the house explanation of mature animals, cubs, camera traps and extrapolation. Species pages should follow it: label what was counted, and do not compare a tiger total with a cheetah total as if they were the same unit.</p></section>
+<section class="card"><h2>Updates, corrections and takedowns</h2>
+<p>When a newer assessment replaces a figure, we update the page and the date. We do not leave a stale number because it was tidy. Readers who spot an error use the <a href="contact.html">contact form</a>. The <a href="corrections.html">corrections policy</a> is the sequence: check the source, fix the page if the report is right, note a significant factual change, and reply with the source if the report is not right.</p>
+<p>We do not name or accuse private individuals. News, when a page discusses it, stays general and tied to a published account. Photo credit mistakes and removal requests are handled as described on the <a href="copyright.html">copyright page</a>, including a formal notice where the law requires one. Legal pages, not this policy, carry the operator's name and address.</p></section>
+<section class="card"><h2>Images</h2>
+<p>Licensed photographs and AI generated illustrations are different things, and the <a href="image-policy/">image policy</a> says how to tell them apart. AI images are labelled. They show a typical animal or place. They are not evidence for a date, a location, or an individual. An article about a real event does not use an AI picture as a picture of that event.</p></section>
+<section class="card"><h2>Advertising and the words</h2>
+<p>The site uses Google AdSense advertising, and has no affiliate links at present. Ads do not decide what we research, what we conclude, or which caveat stays in a paragraph. A sponsor, if one were ever added, would have to be labelled on the page where it appeared before it went live. That rule is repeated in the <a href="disclaimer.html#affiliate">advertising disclosure</a>.</p></section>
+<section class="card"><h2>Games, classrooms and children</h2>
+<p>Games and worksheets are original and use facts already published on the articles. They do not ask students for names or emails. Best scores in the games stay in the browser. The site is a general educational resource. It is not directed at collecting personal information from children. The privacy policy's children section is the data rule. This policy's rule is the content rule: classroom pages stay accurate enough that a teacher can hand them out without stripping out a made up fact.</p></section>
+<section class="card"><h2>How to challenge a page</h2>
+<p>Use the <a href="contact.html">contact form</a>. Include the page address, the sentence, and the source you think we missed or misread. We would rather correct a number than defend one. If you want the editorial standard itself changed, say that too. This page is the standard, and it can be updated, with the date at the bottom moving when it is.</p>
+<p>Last updated 7 December 2026.</p></section>''',
+    related=[("About", "about.html"), ("Corrections policy", "corrections.html"), ("Contact", "contact.html"), ("Image policy", "image-policy/"), ("How big cat numbers are counted", "guides/how-big-cat-numbers-are-counted.html")],
+    priority="0.4")
 
 add("contact.html", "Contact BigCatWise | BigCatWise",
-    "Contact the BigCatWise team with questions, corrections or suggestions about our big cat guides. Use the contact form.",
-    "Contact BigCatWise", kind="page", headline="Contact", modified="2026-10-24",
-    lead='Questions, corrections or ideas for a new guide? Use the form below and we will reply by email.',
-    body='''<section class="card"><h2>Send us a message</h2>
+    "Contact the BigCatWise team with questions, corrections, photo credit issues or guide ideas. The form on this page is the way to reach the editorial team.",
+    "Contact BigCatWise", kind="page", headline="Contact", modified="2026-12-07", reviewed="2026-12-07", cite=True,
+    lead='Questions, corrections or ideas for a new guide? Use the form on this page. It is read by the BigCatWise editorial team, and a reply goes to the email address you type.',
+    body='''<section class="card"><h2>What this form is for</h2>
+<p>Write to us about a page on BigCatWise. The messages we can act on are specific: a number that disagrees with the source listed on the page, a photo credit that names the wrong person, a broken link, a classroom sheet that does not match the article it cites, or a guide you wish existed. The <a href="editorial-policy.html">editorial policy</a> is what we measure a correction against, and the <a href="corrections.html">corrections policy</a> is the sequence we follow once a report arrives.</p>
+<p>A useful message names the page address, quotes the sentence, and points at a source if you have one. "The tiger page is wrong" is harder to check than "the weight range on the tiger page does not match the Cat Specialist Group figure you cite." You do not need to be a biologist to send the first kind. The second kind gets a faster, cleaner check.</p></section>
+<section class="card"><h2>What we cannot do from this form</h2>
+<p>We cannot identify a cat from a photo as a formal opinion, and we cannot tell you whether an animal in front of you is safe. If you are in a park or at a zoo, follow the staff and the signs. If someone is hurt, contact local emergency services. We do not advise on keeping, breeding, transporting or buying big cats, and we do not help with permits.</p>
+<p>We also cannot see a message that never reaches the form. There is no phone line and no social account for this site. The form below is the public door. Privacy requests can also use the email address printed on the <a href="privacy.html">privacy policy</a>, which is the legal page for that address.</p></section>
+<section class="card"><h2>Send us a message</h2>
 <form class="contact" id="contact-form" action="https://formsubmit.co/4497ee41a1200e746e967998473d21da" method="POST">
 <input type="hidden" name="_subject" value="BigCatWise contact"><input type="hidden" name="_template" value="table">
 <input type="hidden" name="_next" value="https://bigcatwise.com/contact.html?sent=1">
@@ -328,15 +387,25 @@ var d=new FormData(f);d.delete('_next');
 fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',body:d,headers:{'Accept':'application/json'}})
 .then(function(r){return r.json()}).then(function(j){if(j&&(j.success===true||j.success==='true')){f.reset();f.hidden=true;show('Thank you. Your message has been sent and we will reply to the email address you gave.',true);}else{throw 0}})
 .catch(function(){b.disabled=false;show('Sorry, the message could not be sent. Please try again in a moment, or use the email address in our privacy policy.',false);});});})();
-</script>''',
-    related=[("About", "about.html"), ("Big cat FAQ", "faq.html")], priority="0.3")
+</script>
+<section class="card"><h2>What happens after you send</h2>
+<p>The form is delivered by FormSubmit, a free form service, to the BigCatWise inbox. We read the message and reply when we can answer from the sources we use. We do not promise a clock time. A correction that checks out is edited on the page, and that page's updated date moves. A report that does not match the sources may get a reply that simply points at the source, with the page left as it is.</p>
+<p>Please do not include passwords, payment details, or information about a child. The note under the form is the short version of the privacy rule: the name, email and message are used to reply, and they are not sold. If the form fails, the error line on the page tells you to try again or to use the address on the privacy policy.</p></section>
+<section class="card"><h2>Before you write</h2>
+<ul>
+<li>For a species fact, check the species page and the sources at the bottom before assuming the site skipped it.</li>
+<li>For a population figure, read <a href="guides/how-big-cat-numbers-are-counted.html">how big cat numbers are counted</a>. A different total is often a different unit, not a mistake.</li>
+<li>For a photo, look at the caption and the <a href="credits/">credits</a> page before reporting a missing photographer.</li>
+<li>For how the words are chosen, read the <a href="about.html">about</a> page and the <a href="editorial-policy.html">editorial policy</a>.</li>
+</ul></section>''',
+    related=[("About", "about.html"), ("Editorial policy", "editorial-policy.html"), ("Corrections policy", "corrections.html"), ("Big cat FAQ", "faq.html")], priority="0.4")
 
 analytics = ("We use Cloudflare Web Analytics to count page views. It is cookieless and does not collect personal data or track you across sites."
              if CF_BEACON_TOKEN else
              "We do not currently run any analytics script. We plan to add Cloudflare Web Analytics, which is cookieless and does not collect personal data or track you across sites, and will update this page when we do.")
 add("privacy.html", "Privacy Policy | BigCatWise",
     "BigCatWise privacy policy: Joshua Israel Ventures LLC is the data controller. What we collect, how contact messages are handled, analytics and your choices.",
-    "Privacy policy", kind="page", headline="Privacy", modified="2026-10-24",
+    "Privacy policy", kind="page", headline="Privacy", modified="2026-12-07",
     lead="BigCatWise is a brand of Joshua Israel Ventures LLC. Joshua Israel Ventures LLC is the data controller for personal information collected through this website. We collect as little information as possible, and this page explains what we collect and why, including how advertising works on the site.",
     body='''<section class="card"><h2>Who we are</h2><p>This website, bigcatwise.com, is owned and operated by Joshua Israel Ventures LLC ("we", "us"). You can contact us about privacy at <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>.</p></section>
 <section class="card"><h2>What we collect</h2><ul>
@@ -346,7 +415,7 @@ add("privacy.html", "Privacy Policy | BigCatWise",
 <li><b>Analytics.</b> ''' + analytics + '''</li>
 <li><b>Advertising.</b> Google AdSense may collect and use cookie and device data to show and measure ads; see Advertising below.</li></ul>
 <p>We use contact details only to reply to you and to handle your request. We do not sell, rent or share them for marketing.</p></section>
-<section class="card"><h2>Hosting and fonts</h2><p>The site is hosted on GitHub Pages. Like any web host, GitHub may log technical data such as IP addresses for security and operations; see GitHub's privacy statement. The Fredoka and Nunito fonts are served from this site itself, not from Google Fonts or any other third party, so loading a page sends no font requests elsewhere.</p></section>
+<section class="card"><h2>Hosting and fonts</h2><p>The site is hosted on Cloudflare Pages. Like any web host, the host may log technical data such as IP addresses for security and operations. Cloudflare's privacy policy is at <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a>. The Fredoka and Nunito fonts are served from this site itself, not from Google Fonts or any other third party, so loading a page sends no font requests elsewhere.</p></section>
 <section class="card" id="analytics"><h2>Analytics</h2><p>We use Cloudflare Web Analytics, a privacy-first, cookieless service, to count page visits. It does not set cookies, use local storage or fingerprint visitors, and it does not track you across other sites. See <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a> for details.</p></section>
 <section class="card" id="advertising"><h2>Advertising</h2><p>We use Google AdSense to show ads, and the AdSense code loads on the pages of this site. Google and its partners use cookies and similar technologies to serve and measure ads, which can include personalised ads based on your visits to this and other sites. You can learn how Google uses information from sites that use its services, and manage ad settings, at <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>. Visitors in the European Economic Area, the United Kingdom and Switzerland are shown a consent message provided through Google's AdSense and consent tools, so you can accept or decline personalised ads, and you can change that choice at any time using the control it provides. You can also opt out of personalised advertising at <a href="https://adssettings.google.com/">adssettings.google.com</a> or <a href="https://www.aboutads.info/choices/">aboutads.info</a>, or block cookies in your browser settings. Blocking cookies may affect how ads display. See also our <a href="disclaimer.html#affiliate">advertising and affiliate disclosure</a>. Google Analytics is described in the next section.</p>
 <h2>Google advertising cookies and your choices</h2><p>Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href="https://adssettings.google.com/" rel="nofollow noopener">Google Ads Settings</a>. Alternatively, you can opt out of a third-party vendor’s use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" rel="nofollow noopener">aboutads.info/choices</a>. For more information, see <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener">how Google uses information from sites or apps that use its services</a>.</p></section>
@@ -356,7 +425,7 @@ add("privacy.html", "Privacy Policy | BigCatWise",
 <section class="card" id="children"><h2>Children</h2><p>BigCatWise is a general educational resource. It is not directed to children under 13 (or under 16 where local law sets a higher age), and we do not knowingly collect personal information from children. We do not target ads to children, and Google ads on the site are not intended to be directed to children. If you believe a child has sent us personal information, please <a href="contact.html">contact us</a> and we will delete it.</p></section>
 <section class="card"><h2>Your rights</h2><p>Depending on where you live, including under the GDPR, UK GDPR, Swiss law and US state privacy laws, you may have the right to access, correct, delete or object to the use of your personal information. Contact us through the <a href="contact.html">contact form</a> or by email and we will respond within a reasonable time. We do not sell personal information.</p></section>
 <section class="card"><h2>Governing law</h2><p>This policy is governed by the laws of the State of Florida, United States, without regard to its conflict of law rules. Any dispute about it will be heard in the state or federal courts located in Florida.</p></section>
-<section class="card"><h2>Changes</h2><p>We will post any changes to this policy on this page. Last updated 23 October 2026.</p></section>''',
+<section class="card"><h2>Changes</h2><p>We will post any changes to this policy on this page. Last updated 7 December 2026. The update on that date corrected the host named in the hosting section. The analytics and advertising sections are unchanged.</p></section>''',
     related=[("Terms of use", "terms.html"), ("Disclaimer", "disclaimer.html"), ("Copyright and takedown", "copyright.html"), ("Corrections policy", "corrections.html"), ("Contact", "contact.html")], priority="0.2")
 
 add("terms.html", "Terms of Use | BigCatWise",
@@ -406,11 +475,14 @@ add("copyright.html", "Copyright, Image Credits and Takedown Notice | BigCatWise
 
 add("corrections.html", "Corrections Policy | BigCatWise",
     "How BigCatWise handles errors: how to report a mistake, how we check it against sources, and how we correct pages and note the date.",
-    "Corrections policy", kind="page", headline="Corrections policy", modified="2026-10-24",
+    "Corrections policy", kind="page", headline="Corrections policy", modified="2026-12-07", reviewed="2026-12-07", cite=True,
     lead="We aim to be accurate and to fix mistakes openly. This page explains how to report an error and what we do about it.",
     body='''<section class="card"><h2>How to report an error</h2><p>Use the <a href="contact.html">contact form</a>. Please give the page address, what you think is wrong, and a source if you have one.</p></section>
 <section class="card"><h2>What we do</h2><ol><li>We check the report against the primary sources listed on the page, such as the IUCN SSC Cat Specialist Group, the IUCN Red List, zoos, conservation organisations and peer reviewed research.</li><li>If we find an error we correct the page, and the page's "last updated" date changes to the date of the correction.</li><li>For a significant factual correction we add a short note on the page saying what changed and when.</li><li>If the report is mistaken, we leave the page as it is and may reply with the source.</li></ol></section>
-<section class="card"><h2>Our standards</h2><p>Every factual claim is supported by the sources listed on its page, and we do not invent statistics or quotes. BigCatWise does not accuse or name private individuals; if news events are discussed, they are described in general terms from cited sources. If you are mentioned or pictured and want something changed, tell us through the <a href="contact.html">contact form</a> and we will review it promptly. Content is educational only and is not professional advice; see our <a href="disclaimer.html">disclaimer</a>.</p></section>''',
+<section class="card"><h2>Our standards</h2><p>Every factual claim is supported by the sources listed on its page, and we do not invent statistics or quotes. BigCatWise does not accuse or name private individuals; if news events are discussed, they are described in general terms from cited sources. If you are mentioned or pictured and want something changed, tell us through the <a href="contact.html">contact form</a> and we will review it promptly. Content is educational only and is not professional advice; see our <a href="disclaimer.html">disclaimer</a>.</p></section>
+<section class="card"><h2>What kind of report this is</h2>
+<p>A typo, a wrong population figure, and a disagreement about emphasis are not the same job. A typo is fixed in place. A figure is checked against the source named on the page, and against a newer source if you send one we can open. A disagreement about emphasis, such as whether a page should have led with threats instead of size, is read against the <a href="editorial-policy.html">editorial policy</a>. We change the page when the policy and the sources agree with you. We do not change it to match a preference the sources do not support.</p>
+<p>A significant factual correction gets a short note on the page saying what changed. The note is specific to that page. We do not paste one stock apology across the site. The reviewed date moves when the check happens, whether or not the words change.</p></section>''',
     related=[("Disclaimer", "disclaimer.html"), ("Copyright and takedown", "copyright.html"), ("About", "about.html"), ("Contact", "contact.html")], priority="0.3")
 
 add("404.html", "Page Not Found | BigCatWise", "This page could not be found.", "This page has wandered off",
@@ -429,10 +501,11 @@ def llms(base):
     for s in ["lion.html", "tiger.html", "leopard.html", "jaguar.html", "cheetah.html", "snow-leopard.html"]:
         L.append(item(s))
     L += ["", "## Topic guides"] + [item(s) for s in ["behavior.html", "habitats.html", "conservation.html", "faq.html", "glossary.html"]]
+    L += ["", "## Longer guides", item("guides/index.html"), item("guides/how-big-cat-numbers-are-counted.html"), item("guides/when-big-cats-share-a-landscape.html"), item("guides/coats-voices-and-bodies.html")]
     L += ["", "## Tools", item("which-big-cat-is-it.html"), "- [Big cats by region](%swhich-big-cat-is-it.html#by-region): deep links #africa, #asia, #south-asia, #southeast-asia, #east-asia, #central-asia, #middle-east, #americas (also #north-america, #central-america, #south-america), #elsewhere (also #europe, #australia)" % base, item("compare.html"),
           "- [Comparison table rows](%scompare.html#table): deep links such as #row-tiger and #row-cheetah" % base]
     L += ["", "## Blog"] + [item(p.path) for p in POSTS]
     L += ["", "## Games (free, no sign up, no personal data collected by us)"] + [item(s) for s in ["games/index.html", "games/rosette-detective/index.html", "games/cheetah-burst/index.html", "games/range-roundup/index.html"]]
     L += ["", "## For teachers and students (free printables, lesson plans, research list)"] + [item(s) for s in ["teachers/index.html", "teachers/big-cat-fact-sheets.html", "teachers/big-cat-worksheets.html", "teachers/answer-keys.html", "teachers/big-cat-vocabulary.html", "teachers/big-cat-adaptations-lesson-plan.html", "teachers/cheetah-worksheet-3rd-grade.html", "teachers/lion-pride-lesson-plan.html", "research/index.html"]]
-    L += ["", "## Optional", item("about.html"), item("credits/index.html"), item("image-policy/index.html"), item("contact.html"), item("terms.html"), item("privacy.html"), item("disclaimer.html"), item("copyright.html"), item("corrections.html"), ""]
+    L += ["", "## Optional", item("about.html"), item("editorial-policy.html"), item("credits/index.html"), item("image-policy/index.html"), item("contact.html"), item("terms.html"), item("privacy.html"), item("disclaimer.html"), item("copyright.html"), item("corrections.html"), ""]
     return "\n".join(L)

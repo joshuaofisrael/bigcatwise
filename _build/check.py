@@ -24,5 +24,15 @@ for f in files:
 for k,v in list(titles.items())+list(descs.items()):
     if len(v)>1: print('DUP',k,v); bad+=1
 import subprocess, sys
+sm=open(os.path.join(root,'sitemap.xml')).read()
+base='https://bigcatwise.com/'
+for f in files:
+    rel=os.path.relpath(f,root)
+    if rel=='404.html': continue
+    if rel=='index.html': loc=base
+    elif rel.endswith('/index.html'): loc=base+rel[:-len('index.html')]
+    else: loc=base+rel
+    if '<loc>%s</loc>'%loc not in sm:
+        print('NOT IN SITEMAP', rel); bad+=1
 if subprocess.call([sys.executable, os.path.join(root,'_build','legal_gate.py'), '--no-queue']): print('LEGAL HOLD (HOLD_REVIEW)'); bad+=1
 print('problems:',bad)

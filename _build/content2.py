@@ -305,7 +305,7 @@ add("about.html", "About BigCatWise: Who We Are & How We Write | BigCatWise",
 
 add("contact.html", "Contact BigCatWise | BigCatWise",
     "Contact the BigCatWise team with questions, corrections or suggestions about our big cat guides. Use the contact form.",
-    "Contact BigCatWise", kind="page", headline="Contact", modified="2026-10-24",
+    "Contact BigCatWise", kind="page", headline="Contact", modified="2027-01-01",
     lead='Questions, corrections or ideas for a new guide? Use the form below and we will reply by email.',
     body='''<section class="card"><h2>Send us a message</h2>
 <form class="contact" id="contact-form" action="https://formsubmit.co/4497ee41a1200e746e967998473d21da" method="POST">
@@ -319,6 +319,9 @@ add("contact.html", "Contact BigCatWise | BigCatWise",
 <button class="btn" type="submit">Send message</button></form>
 <p id="contact-status" class="form-status" role="status" aria-live="polite" hidden></p>
 <p class="note">We use your name, email and message only to reply to you. We do not share or sell them. The form is delivered by FormSubmit, a free form service. See our <a href="privacy.html">privacy policy</a>.</p></section>
+<section class="card"><h2>Advertising, sponsorship or other paid work</h2>
+<p>BigCatWise does not take payment on this site. For advertising, sponsorship, tip or other paid requests, use <a href="quote.html">Request a quote</a>. We reply by email with a price quote and handle payment manually by invoice. Prices are quoted on request.</p>
+<p><a class="btn" href="quote.html">Request a quote</a></p></section>
 <script>
 (function(){var f=document.getElementById('contact-form'),s=document.getElementById('contact-status');if(!f||!s)return;
 function show(t,ok){s.textContent=t;s.hidden=false;s.className='form-status '+(ok?'ok':'err');}
@@ -329,18 +332,77 @@ fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',bo
 .then(function(r){return r.json()}).then(function(j){if(j&&(j.success===true||j.success==='true')){f.reset();f.hidden=true;show('Thank you. Your message has been sent and we will reply to the email address you gave.',true);}else{throw 0}})
 .catch(function(){b.disabled=false;show('Sorry, the message could not be sent. Please try again in a moment, or use the email address in our privacy policy.',false);});});})();
 </script>''',
-    related=[("About", "about.html"), ("Big cat FAQ", "faq.html")], priority="0.3")
+    related=[("Request a quote", "quote.html"), ("About", "about.html"), ("Big cat FAQ", "faq.html")], priority="0.3")
+
+add("quote.html", "Request a Quote | BigCatWise",
+    "Request a BigCatWise quote for advertising, sponsorship or other paid work. No payment is taken on this site; we reply by email with a price.",
+    "Request a quote", kind="page", headline="Request a quote", modified="2027-01-01",
+    lead="Tell us what you need. We will reply by email with a price quote. No payment is taken on this site; any agreed work is invoiced manually.",
+    body='''<section class="card"><h2>Quote request form</h2>
+<p>Use this form for advertising, sponsorship, tip or other paid requests. Prices are quoted on request after we review the details.</p>
+<form class="contact" id="quote-form" action="https://formsubmit.co/4497ee41a1200e746e967998473d21da" method="POST">
+<input type="hidden" name="_subject" value="BigCatWise quote request">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://bigcatwise.com/quote-thanks.html">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="name">Name</label><input id="name" type="text" name="name" required autocomplete="name">
+<label for="email">Email</label><input id="email" type="email" name="email" required autocomplete="email">
+<label for="want">What they want</label><input id="want" type="text" name="want" required placeholder="e.g. Advertise with us, sponsorship, tip">
+<label for="details">Details / notes</label><textarea id="details" name="details" rows="6" placeholder="Audience, timing, budget range or other notes"></textarea>
+<label class="check" for="ack"><input id="ack" type="checkbox" name="acknowledgment" value="quote-request-not-purchase" required> This is a quote request, not a purchase. No payment is taken on this site.</label>
+<button class="btn" type="submit">Request a quote</button></form>
+<p id="quote-status" class="form-status" role="status" aria-live="polite" hidden></p>
+<p class="note">We use your details only to reply with a quote. The form is delivered by FormSubmit. See our <a href="privacy.html">privacy policy</a>.</p></section>
+<script>
+(function(){var f=document.getElementById('quote-form'),s=document.getElementById('quote-status'),w=document.getElementById('want');if(!f||!s)return;
+try{var q=new URLSearchParams(location.search);var pre=q.get('want')||q.get('item')||q.get('product');if(pre&&w&&!w.value)w.value=pre;}catch(e){}
+function show(t,ok){s.textContent=t;s.hidden=false;s.className='form-status '+(ok?'ok':'err');}
+f.addEventListener('submit',function(e){if(!window.fetch||!window.FormData)return;e.preventDefault();var b=f.querySelector('button');b.disabled=true;
+var d=new FormData(f);d.delete('_next');
+fetch(f.action.replace('formsubmit.co/','formsubmit.co/ajax/'),{method:'POST',body:d,headers:{'Accept':'application/json'}})
+.then(function(r){return r.json()}).then(function(j){if(j&&(j.success===true||j.success==='true')){location.href='quote-thanks.html';}else{throw 0}})
+.catch(function(){b.disabled=false;show('Sorry, the quote request could not be sent. Please try again in a moment.',false);});});})();
+</script>''',
+    related=[("Contact", "contact.html"), ("Advertising disclosure", "disclaimer.html#affiliate"), ("Privacy", "privacy.html")], priority="0.3")
+
+add("quote-thanks.html", "Quote Request Received | BigCatWise",
+    "Thank you for your BigCatWise quote request. We will reply by email with a price quote. No payment is taken on this site.",
+    "Thank you for your quote request", kind="page", headline="Quote request received", modified="2027-01-01",
+    lead="We have received your quote request and will reply by email with a price quote. No payment is taken on this site.",
+    body='''<section class="card"><h2>What happens next</h2>
+<p>We review your request and reply by email with a quoted price. If we agree to go ahead, payment is handled manually by invoice off this website.</p>
+<p><a class="btn" href="quote.html">Send another quote request</a> <a class="btn alt" href="contact.html">Contact form</a> <a class="btn alt" href="./">Home</a></p></section>''',
+    related=[("Request a quote", "quote.html"), ("Contact", "contact.html"), ("Home", "index.html")], priority="0.2", sitemap=False)
+
+# Former checkout-style paths kept as disabled stubs (static host cannot emit true 410; wording points to the quote form).
+for _path, _title, _h1 in [
+    ("checkout.html", "Checkout Unavailable | BigCatWise", "Checkout unavailable"),
+    ("billing.html", "Billing Unavailable | BigCatWise", "Billing unavailable"),
+    ("success.html", "Checkout Success Path Closed | BigCatWise", "Checkout success path closed"),
+    ("cancel.html", "Checkout Cancel Path Closed | BigCatWise", "Checkout cancel path closed"),
+    ("webhook.html", "Webhook Unavailable | BigCatWise", "Webhook unavailable"),
+]:
+    add(_path, _title,
+        "Online payment on BigCatWise is disabled. Request a quote instead; we reply by email with a price. (%s)" % _h1,
+        _h1, kind="page", modified="2027-01-01", noindex=True, sitemap=False, show_dates=False,
+        lead="This path is gone. BigCatWise does not take payment on the site.",
+        body='''<section class="card"><h2>Use a quote request instead</h2>
+<p>Any advertising, sponsorship, tip or other paid request is handled as a quote. Submit the form and we will email a price, then invoice manually if you proceed.</p>
+<p><a class="btn" href="quote.html">Request a quote</a> <a class="btn alt" href="contact.html">Contact</a></p>
+<p class="note">Status intent: 410 Gone / 503 Service Unavailable for former checkout, billing and webhook routes.</p></section>''',
+        related=[("Request a quote", "quote.html"), ("Contact", "contact.html")])
 
 analytics = ("We use Cloudflare Web Analytics to count page views. It is cookieless and does not collect personal data or track you across sites."
              if CF_BEACON_TOKEN else
              "We do not currently run any analytics script. We plan to add Cloudflare Web Analytics, which is cookieless and does not collect personal data or track you across sites, and will update this page when we do.")
 add("privacy.html", "Privacy Policy | BigCatWise",
-    "BigCatWise privacy policy: Joshua Israel Ventures LLC is the data controller. What we collect, how contact messages are handled, analytics and your choices.",
-    "Privacy policy", kind="page", headline="Privacy", modified="2026-10-24",
+    "BigCatWise privacy policy: Joshua Israel Ventures LLC is the data controller. What we collect, how contact and quote messages are handled, analytics and your choices.",
+    "Privacy policy", kind="page", headline="Privacy", modified="2027-01-01",
     lead="BigCatWise is a brand of Joshua Israel Ventures LLC. Joshua Israel Ventures LLC is the data controller for personal information collected through this website. We collect as little information as possible, and this page explains what we collect and why, including how advertising works on the site.",
     body='''<section class="card"><h2>Who we are</h2><p>This website, bigcatwise.com, is owned and operated by Joshua Israel Ventures LLC ("we", "us"). You can contact us about privacy at <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>.</p></section>
 <section class="card"><h2>What we collect</h2><ul>
 <li><b>Contact form messages.</b> If you use our <a href="contact.html">contact form</a>, the name, email address and message you type are sent to FormSubmit (formsubmit.co), a third party form service that passes them to our inbox and may process technical data such as your IP address under its own privacy policy. Do not include sensitive personal information in your message.</li>
+<li><b>Quote request messages.</b> If you use our <a href="quote.html">quote request form</a>, the name, email, what you want, notes and acknowledgment you submit are sent the same way through FormSubmit so we can reply with a price quote. We do not take payment on this site and we do not use a card payment processor on bigcatwise.com.</li>
 <li><b>Emails you send us.</b> If you email us directly, we receive your email address and whatever you include in the message.</li>
 <li><b>Games.</b> Our <a href="games/">games</a> save your best score only in your own browser (local storage) so you can try to beat it. It is never sent to us or anyone else, and you can clear it by clearing your browser's site data. The games need no sign up and collect no personal data.</li>
 <li><b>Analytics.</b> ''' + analytics + '''</li>
@@ -352,16 +414,17 @@ add("privacy.html", "Privacy Policy | BigCatWise",
 <h2>Google advertising cookies and your choices</h2><p>Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href="https://adssettings.google.com/" rel="nofollow noopener">Google Ads Settings</a>. Alternatively, you can opt out of a third-party vendor’s use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" rel="nofollow noopener">aboutads.info/choices</a>. For more information, see <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener">how Google uses information from sites or apps that use its services</a>.</p></section>
 <section class="card" id="google-analytics"><h2>Google Analytics 4</h2><p>We use Google Analytics 4, a web analytics service provided by Google, to understand how visitors use the site so we can improve it. It collects information such as the pages you view, how long you stay, the site that referred you, your approximate location (derived from your IP address, which Google Analytics 4 does not log or store), and your device, browser and screen size. It sets first party cookies, such as <code>_ga</code> and <code>_ga_&lt;ID&gt;</code>, that store a random identifier and last for up to two years. We do not send Google your name, email address or other information that identifies you directly.</p><p>Google Analytics is opt in everywhere. It does not load, and sets no cookies, until you choose Accept in the cookie banner. If you choose Decline, it stays off and any Google Analytics cookies are removed. Your choice is saved in your browser, and you can change it at any time with the Cookie settings link at the bottom of every page. We also use Google Consent Mode, so advertising and analytics storage start switched off for visitors in the European Economic Area, the United Kingdom and Switzerland. You can opt out of Google Analytics in any browser by installing the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt out browser add on</a>, or by blocking cookies. Learn more in <a href="https://policies.google.com/privacy">Google's privacy policy</a> and at <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</p></section>
 <section class="card"><h2>Cookies and affiliates</h2><p>Apart from the cookies Google and its partners may set for advertising and Google Analytics, this site does not set cookies of its own. There are no affiliate links or affiliate cookies on this site. If that changes, we will update this policy and our <a href="disclaimer.html">disclaimer</a> before it goes live.</p></section>
-<section class="card"><h2>Retention and your choices</h2><p>We keep contact messages only as long as needed to respond and keep a reasonable record of the conversation. You can ask us to access, correct or delete the personal information you sent us by emailing <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>.</p></section>
+<section class="card"><h2>No on-site payments</h2><p>BigCatWise does not process card payments or subscriptions on this website. Quote requests and follow-up invoices are handled by email. We do not share your form details with a payment processor for checkout on this site.</p></section>
+<section class="card"><h2>Retention and your choices</h2><p>We keep contact and quote messages only as long as needed to respond and keep a reasonable record of the conversation. You can ask us to access, correct or delete the personal information you sent us by emailing <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>.</p></section>
 <section class="card" id="children"><h2>Children</h2><p>BigCatWise is a general educational resource. It is not directed to children under 13 (or under 16 where local law sets a higher age), and we do not knowingly collect personal information from children. We do not target ads to children, and Google ads on the site are not intended to be directed to children. If you believe a child has sent us personal information, please <a href="contact.html">contact us</a> and we will delete it.</p></section>
 <section class="card"><h2>Your rights</h2><p>Depending on where you live, including under the GDPR, UK GDPR, Swiss law and US state privacy laws, you may have the right to access, correct, delete or object to the use of your personal information. Contact us through the <a href="contact.html">contact form</a> or by email and we will respond within a reasonable time. We do not sell personal information.</p></section>
 <section class="card"><h2>Governing law</h2><p>This policy is governed by the laws of the State of Florida, United States, without regard to its conflict of law rules. Any dispute about it will be heard in the state or federal courts located in Florida.</p></section>
-<section class="card"><h2>Changes</h2><p>We will post any changes to this policy on this page. Last updated 23 October 2026.</p></section>''',
-    related=[("Terms of use", "terms.html"), ("Disclaimer", "disclaimer.html"), ("Copyright and takedown", "copyright.html"), ("Corrections policy", "corrections.html"), ("Contact", "contact.html")], priority="0.2")
+<section class="card"><h2>Changes</h2><p>We will post any changes to this policy on this page. Last updated 1 January 2027.</p></section>''',
+    related=[("Terms of use", "terms.html"), ("Disclaimer", "disclaimer.html"), ("Copyright and takedown", "copyright.html"), ("Corrections policy", "corrections.html"), ("Request a quote", "quote.html"), ("Contact", "contact.html")], priority="0.2")
 
 add("terms.html", "Terms of Use | BigCatWise",
-    "BigCatWise terms of use: educational information only, use at your own risk, no warranties, limitation of liability, indemnification and Florida law.",
-    "Terms of use", kind="page", headline="Terms of use", modified="2026-10-24",
+    "BigCatWise terms of use: educational information only, quote requests and manual invoices, use at your own risk, no warranties, limitation of liability, indemnification and Florida law.",
+    "Terms of use", kind="page", headline="Terms of use", modified="2027-01-01",
     lead="These terms govern your use of bigcatwise.com. By using the site you agree to them. If you do not agree, please do not use the site.",
     body='''<section class="card"><h2>Who you are agreeing with</h2><p>BigCatWise is a brand owned by Joshua Israel Ventures LLC. BigCatWise is a brand name, not a separate company or a registered assumed name. When you use this website, your agreement is with Joshua Israel Ventures LLC ("we", "us").</p></section>
 <section class="card" id="educational"><h2>Educational information only, not advice</h2><p>All content on BigCatWise is general educational information about big cats. It is not professional advice of any kind, including wildlife, veterinary, medical, first aid, animal handling or animal management advice, travel or personal safety advice, or legal advice. Nothing on this site tells you how to approach, keep, handle, feed, photograph or interact with a big cat safely, and nothing on it should be read that way. Big cats are dangerous. Never enter an enclosure, climb or cross a barrier, or approach, feed or handle a wild or captive big cat. Keeping a big cat is regulated or illegal in many places. For safety, travel, health or animal welfare decisions, follow the instructions of park, zoo and wildlife authorities and consult qualified professionals. Facts and population figures are summaries of published sources and may change as new research appears.</p></section>
@@ -372,14 +435,15 @@ add("terms.html", "Terms of Use | BigCatWise",
 <section class="card"><h2>Intellectual property</h2><p>The BigCatWise name and logo, and all original text and illustrations on this site, are owned by Joshua Israel Ventures LLC. You may share links and short quotations with attribution. Please do not copy or republish substantial parts of the site without written permission. Photos and images are credited separately; see our <a href="copyright.html">copyright, image credit and takedown notice</a>.</p></section>
 <section class="card"><h2>External links</h2><p>We link to outside sources such as zoos, conservation organisations and scientific journals. Links are provided as sources and for convenience only. They are not endorsements, we do not control those sites, and we are not responsible for their content, accuracy, availability or policies. You visit them at your own risk.</p></section>
 <section class="card" id="people"><h2>People and sources</h2><p>BigCatWise does not accuse or name private individuals. When we discuss a news event we describe it in general terms and rely on published, cited sources, and every factual claim on the site is supported by the sources listed on the page. If you believe something is inaccurate, see our <a href="corrections.html">corrections policy</a>.</p></section>
-<section class="card"><h2>Advertising</h2><p>The site shows ads served by Google AdSense. Ads are not endorsements. See our <a href="disclaimer.html#affiliate">advertising and affiliate disclosure</a> and <a href="privacy.html#advertising">privacy policy</a>.</p></section>
+<section class="card" id="quotes"><h2>Quotes, advertising and paid work</h2><p>BigCatWise does not sell products or take payment on this website. Advertising, sponsorship, tip or other paid requests are <a href="quote.html">quote requests</a> only. We reply by email with a quoted price and, if you accept, arrange payment manually by invoice. Submitting a quote request is not a purchase and creates no obligation to buy. Former checkout, billing and webhook paths are disabled.</p></section>
+<section class="card"><h2>Advertising</h2><p>The site shows ads served by Google AdSense. Ads are not endorsements. Direct advertising or sponsorship with us is quoted on request via the <a href="quote.html">quote form</a>. See our <a href="disclaimer.html#affiliate">advertising and affiliate disclosure</a> and <a href="privacy.html#advertising">privacy policy</a>.</p></section>
 <section class="card"><h2>Governing law</h2><p>These terms are governed by the laws of the State of Florida, United States, without regard to its conflict of law rules. Any dispute arising from these terms or this site will be heard in the state or federal courts located in Florida.</p></section>
-<section class="card"><h2>Changes and contact</h2><p>We may update these terms by posting a new version on this page, and your continued use of the site means you accept the updated terms. If any part of these terms is found unenforceable, the rest stays in effect. Questions: <a href="contact.html">contact form</a> or <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>. Last updated 23 October 2026.</p></section>''',
-    related=[("Privacy", "privacy.html"), ("Disclaimer", "disclaimer.html"), ("Copyright and takedown", "copyright.html"), ("Corrections policy", "corrections.html"), ("Contact", "contact.html")], priority="0.2")
+<section class="card"><h2>Changes and contact</h2><p>We may update these terms by posting a new version on this page, and your continued use of the site means you accept the updated terms. If any part of these terms is found unenforceable, the rest stays in effect. Questions: <a href="contact.html">contact form</a> or <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>. Last updated 1 January 2027.</p></section>''',
+    related=[("Privacy", "privacy.html"), ("Disclaimer", "disclaimer.html"), ("Copyright and takedown", "copyright.html"), ("Corrections policy", "corrections.html"), ("Request a quote", "quote.html"), ("Contact", "contact.html")], priority="0.2")
 
 add("disclaimer.html", "Disclaimer & Affiliate Disclosure | BigCatWise",
     "BigCatWise disclaimer: educational information only, not veterinary, medical or safety advice, no warranty, plus our advertising and affiliate disclosure.",
-    "Disclaimer and affiliate disclosure", kind="page", headline="Disclaimer", modified="2026-10-24",
+    "Disclaimer and affiliate disclosure", kind="page", headline="Disclaimer", modified="2027-01-01",
     lead="BigCatWise is a brand of Joshua Israel Ventures LLC. Please read this disclaimer together with our terms of use.",
     body='''<section class="card"><h2>Accuracy</h2><p>We research every page carefully and cite reputable sources such as the IUCN SSC Cat Specialist Group, the IUCN Red List, leading zoos, conservation organisations and peer reviewed studies. Even so, wild animal populations, conservation status and scientific understanding change, and errors can happen. We make no guarantee that any information is complete, current or error free. If you spot a mistake, please <a href="contact.html">tell us</a>.</p></section>
 <section class="card" id="not-advice"><h2>Educational information only, not advice</h2><p>BigCatWise is an educational resource. Its content is general information and is not wildlife, veterinary, medical, animal handling, travel, personal safety or legal advice. It is not a guide to approaching, keeping or handling big cats. Big cats can kill and seriously injure people. Never enter an enclosure, cross or climb a barrier, or approach, feed or touch a wild or captive big cat, and always follow the rules and staff instructions of zoos, sanctuaries and parks. In an emergency contact local emergency services and the relevant wildlife authority.</p></section>
@@ -387,10 +451,10 @@ add("disclaimer.html", "Disclaimer & Affiliate Disclosure | BigCatWise",
 <section class="card" id="no-warranty"><h2>No warranty, use at your own risk, limitation of liability</h2><p>Everything on this site is provided "as is" and "as available" with no warranty of any kind. You use the site and rely on its content at your own risk. To the fullest extent permitted by law, Joshua Israel Ventures LLC and its members, managers and contributors are not liable for any loss, injury, damage or expense arising from your use of, or reliance on, the site. See our <a href="terms.html#indemnification">terms of use</a> for the full limitation of liability and indemnification terms.</p></section>
 <section class="card"><h2>Third party links and content</h2><p>Links to zoos, conservation groups, journals and other sites are sources only. They are not endorsements, and we do not control or take responsibility for them. Ads are supplied by Google and its partners and are not endorsed by us.</p></section>
 <section class="card"><h2>People, sources and images</h2><p>BigCatWise does not accuse or name private individuals. Discussion of news events is general and based on cited published sources, and every factual claim is sourced on the page. Some images are AI generated and labelled as such; they are illustrations of typical animals, not photographs of real events. See our <a href="copyright.html">copyright and image credit notice</a> and <a href="corrections.html">corrections policy</a>.</p></section>
-<section class="card" id="affiliate"><h2>Advertising and affiliate disclosure</h2><p>BigCatWise uses advertising served by Google AdSense, and we may earn revenue from it. There are currently no sponsored posts or affiliate links, and we receive no compensation from any organisation, product or service for mentioning any organisation, product or service. Links to zoos, conservation groups and research are provided purely as sources.</p><p>Ads are chosen by Google and are not endorsements by us. Advertising never changes what we write: articles are sourced and edited independently of advertisers. If we add sponsored posts or affiliate links in future, we will disclose them clearly and conspicuously on the pages where they appear, in line with the US Federal Trade Commission's guidance on endorsements, and update this page and our <a href="privacy.html">privacy policy</a>. See the privacy policy for how Google uses cookies.</p></section>
+<section class="card" id="affiliate"><h2>Advertising and affiliate disclosure</h2><p>BigCatWise uses advertising served by Google AdSense, and we may earn revenue from it. There are currently no sponsored posts or affiliate links, and we receive no compensation from any organisation, product or service for mentioning any organisation, product or service. Links to zoos, conservation groups and research are provided purely as sources.</p><p>Ads are chosen by Google and are not endorsements by us. Advertising never changes what we write: articles are sourced and edited independently of advertisers. If you want to advertise with us or sponsor content, <a href="quote.html">request a quote</a>; prices are quoted on request and no payment is taken on this site. If we add sponsored posts or affiliate links in future, we will disclose them clearly and conspicuously on the pages where they appear, in line with the US Federal Trade Commission's guidance on endorsements, and update this page and our <a href="privacy.html">privacy policy</a>. See the privacy policy for how Google uses cookies.</p></section>
 <section class="card"><h2>Governing law</h2><p>This disclaimer is governed by the laws of the State of Florida, United States, without regard to its conflict of law rules. Any dispute about it will be heard in the state or federal courts located in Florida.</p></section>
-<section class="card"><h2>Contact</h2><p>Questions about this disclaimer: <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>. Last updated 23 October 2026.</p></section>''',
-    related=[("Terms of use", "terms.html"), ("Privacy", "privacy.html"), ("Copyright and takedown", "copyright.html"), ("Corrections policy", "corrections.html"), ("Contact", "contact.html")], priority="0.2")
+<section class="card"><h2>Contact</h2><p>Questions about this disclaimer: <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a>. Last updated 1 January 2027.</p></section>''',
+    related=[("Terms of use", "terms.html"), ("Privacy", "privacy.html"), ("Copyright and takedown", "copyright.html"), ("Corrections policy", "corrections.html"), ("Request a quote", "quote.html"), ("Contact", "contact.html")], priority="0.2")
 
 add("copyright.html", "Copyright, Image Credits and Takedown Notice | BigCatWise",
     "BigCatWise copyright notice, image credits, AI generated image labelling and how to send a DMCA or other takedown notice to Joshua Israel Ventures LLC.",
@@ -434,5 +498,5 @@ def llms(base):
     L += ["", "## Blog"] + [item(p.path) for p in POSTS]
     L += ["", "## Games (free, no sign up, no personal data collected by us)"] + [item(s) for s in ["games/index.html", "games/rosette-detective/index.html", "games/cheetah-burst/index.html", "games/range-roundup/index.html"]]
     L += ["", "## For teachers and students (free printables, lesson plans, research list)"] + [item(s) for s in ["teachers/index.html", "teachers/big-cat-fact-sheets.html", "teachers/big-cat-worksheets.html", "teachers/answer-keys.html", "teachers/big-cat-vocabulary.html", "teachers/big-cat-adaptations-lesson-plan.html", "teachers/cheetah-worksheet-3rd-grade.html", "teachers/lion-pride-lesson-plan.html", "research/index.html"]]
-    L += ["", "## Optional", item("about.html"), item("credits/index.html"), item("image-policy/index.html"), item("contact.html"), item("terms.html"), item("privacy.html"), item("disclaimer.html"), item("copyright.html"), item("corrections.html"), ""]
+    L += ["", "## Optional", item("about.html"), item("credits/index.html"), item("image-policy/index.html"), item("contact.html"), item("quote.html"), item("terms.html"), item("privacy.html"), item("disclaimer.html"), item("copyright.html"), item("corrections.html"), ""]
     return "\n".join(L)

@@ -58,6 +58,19 @@ Content is general education. Population figures are estimates that change as ne
 - [Which big cat bites the hardest?](https://bigcatwise.com/blog/which-big-cat-bites-the-hardest.html): Skull based studies put tiger and lion canine bite force above 1,500 newtons, but the jaguar bites hardest relative to its size. Bite force compared by species.
 - [Why do cheetahs have black tear marks?](https://bigcatwise.com/blog/why-do-cheetahs-have-tear-marks.html): Cheetah tear marks may cut sun glare for daytime hunts, zoos and CCF say. That is a hypothesis, not a lab proof. How to spot them vs leopard spots.
 
+- [Why Do Big Cats Have Whiskers? How Vibrissae Help Them Hunt](https://bigcatwise.com/blog/why-do-big-cats-have-whiskers): Ported from live bigcatwise.com so the repo matches published posts.
+- [Can Tigers See in the Dark? How a Tiger's Night Vision Works](https://bigcatwise.com/blog/can-tigers-see-in-the-dark): Ported from live bigcatwise.com so the repo matches published posts.
+- [Why do big cats have rough tongues?](https://bigcatwise.com/blog/why-do-big-cats-have-rough-tongues): Ported from live bigcatwise.com so the repo matches published posts.
+- [Why do cheetahs have long tails?](https://bigcatwise.com/blog/why-do-cheetahs-have-long-tails): Ported from live bigcatwise.com so the repo matches published posts.
+- [How do scientists identify individual tigers?](https://bigcatwise.com/blog/how-scientists-identify-individual-tigers): Ported from live bigcatwise.com so the repo matches published posts.
+- [Do cheetahs have retractable claws?](https://bigcatwise.com/blog/do-cheetahs-have-retractable-claws): Ported from live bigcatwise.com so the repo matches published posts.
+- [Why do jaguars have spots?](https://bigcatwise.com/blog/why-do-jaguars-have-spots): Ported from live bigcatwise.com so the repo matches published posts.
+- [How long is a lion pregnant?](https://bigcatwise.com/blog/how-long-is-a-lion-pregnant): Ported from live bigcatwise.com so the repo matches published posts.
+- [How much does a lion weigh?](https://bigcatwise.com/blog/how-much-does-a-lion-weigh): Ported from live bigcatwise.com so the repo matches published posts.
+- [What is a black panther?](https://bigcatwise.com/blog/what-is-a-black-panther): Ported from live bigcatwise.com so the repo matches published posts.
+- [Do cheetahs live in groups?](https://bigcatwise.com/blog/do-cheetahs-live-in-groups): Ported from live bigcatwise.com so the repo matches published posts.
+- [How do tigers communicate?](https://bigcatwise.com/blog/how-do-tigers-communicate): Ported from live bigcatwise.com so the repo matches published posts.
+
 ## Games (free, no sign up, no personal data collected by us)
 - [Games](https://bigcatwise.com/games/): Free big cat games that teach real facts: identify big cats by their coats, sprint like a cheetah and round up big cats by habitat. No sign up.
 - [Rosette Detective](https://bigcatwise.com/games/rosette-detective/): Free big cat ID game: look at a close up of a coat and decide if it is a lion, tiger, leopard, jaguar, cheetah or snow leopard. Learn a real fact every round.
@@ -79,6 +92,7 @@ Content is general education. Population figures are estimates that change as ne
 - [About](https://bigcatwise.com/about.html): About BigCatWise: an independent big cat education site. How we research, source and update our content.
 - [Photo credits](https://bigcatwise.com/credits/): Credits and licences for every photo on BigCatWise: source file, photographer, licence and where each image is used. All photos are CC0 or Creative Commons licensed.
 - [Image policy](https://bigcatwise.com/image-policy/): How BigCatWise uses pictures: AI generated photo style illustrations and licensed Wikimedia Commons photographs, and where the Source link under every image leads.
+- [Request a quote](https://bigcatwise.com/quote.html): Request a BigCatWise quote for advertising, sponsorship or other paid work. No payment is taken on this site; we reply by email with a price.
 - [Contact](https://bigcatwise.com/contact.html): Contact the BigCatWise team with questions, corrections or suggestions about our big cat guides. Use the contact form.
 - [Terms of use](https://bigcatwise.com/terms.html): BigCatWise terms of use: educational information only, use at your own risk, no warranties, limitation of liability, indemnification and Florida law.
 - [Privacy](https://bigcatwise.com/privacy.html): BigCatWise privacy policy: Joshua Israel Ventures LLC is the data controller. What we collect, how contact messages are handled, analytics and your choices.

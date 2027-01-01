@@ -65,8 +65,10 @@ a.read span{display:block;font:600 .95rem "Fredoka",system-ui,sans-serif;color:v
 .compare-box{background:#fff8ec;border:2px solid var(--line);border-radius:16px;padding:.85rem 1rem;margin:1rem 0}
 .compare-box h3{margin:.1rem 0 .35rem;font-size:1.05rem}
 .compare-box ul{margin:.4rem 0 0;padding-left:1.1rem}.compare-box li{margin:.25rem 0}
-form.contact{display:grid;gap:.4rem;max-width:560px}form.contact input,form.contact textarea{font:inherit;padding:.6rem .8rem;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink)}
-form.contact input:focus,form.contact textarea:focus{outline:3px solid var(--orange);outline-offset:1px;box-shadow:var(--glow-o)}form.contact button{justify-self:start;margin-top:.6rem}
+form.contact{display:grid;gap:.4rem;max-width:560px}form.contact input,form.contact textarea,form.contact select{font:inherit;padding:.6rem .8rem;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink)}
+form.contact input:focus,form.contact textarea:focus,form.contact select:focus{outline:3px solid var(--orange);outline-offset:1px;box-shadow:var(--glow-o)}form.contact button{justify-self:start;margin-top:.6rem}
+form.contact .check{display:flex;gap:.7rem;align-items:flex-start;margin:.4rem 0 .2rem;font-weight:600;line-height:1.35}
+form.contact .check input{width:1.15rem;height:1.15rem;margin:.15rem 0 0;flex:0 0 auto;accent-color:var(--orange)}
 footer{text-align:center;padding:2rem 1.2rem 2.4rem;color:#fff3df;font-size:.9rem;margin-top:2rem;background:var(--night);border-top:3px solid var(--orange);box-shadow:0 -2px 0 var(--gold),0 -6px 22px rgba(255,106,0,.35)}
 footer a{color:var(--gold)}footer a:hover{color:#fff;background:rgba(255,196,0,.2)}
 footer h2{color:var(--gold);font-size:1.25rem;margin:0 0 .3rem;text-shadow:0 0 10px rgba(255,196,0,.6)}

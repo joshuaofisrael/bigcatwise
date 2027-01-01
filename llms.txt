@@ -79,9 +79,9 @@ Content is general education. Population figures are estimates that change as ne
 - [About](https://bigcatwise.com/about.html): About BigCatWise: an independent big cat education site. How we research, source and update our content.
 - [Photo credits](https://bigcatwise.com/credits/): Credits and licences for every photo on BigCatWise: source file, photographer, licence and where each image is used. All photos are CC0 or Creative Commons licensed.
 - [Image policy](https://bigcatwise.com/image-policy/): How BigCatWise uses pictures: AI generated photo style illustrations and licensed Wikimedia Commons photographs, and where the Source link under every image leads.
-- [Contact](https://bigcatwise.com/contact.html): Contact the BigCatWise team with questions, corrections or suggestions about our big cat guides. Use the contact form.
+- [Contact](https://bigcatwise.com/contact.html): Contact the BigCatWise team with questions, corrections or suggestions about our big cat guides.
 - [Terms of use](https://bigcatwise.com/terms.html): BigCatWise terms of use: educational information only, use at your own risk, no warranties, limitation of liability, indemnification and Florida law.
-- [Privacy](https://bigcatwise.com/privacy.html): BigCatWise privacy policy: Joshua Israel Ventures LLC is the data controller. What we collect, how contact messages are handled, analytics and your choices.
+- [Privacy](https://bigcatwise.com/privacy.html): BigCatWise privacy policy: Joshua Israel Ventures LLC is the data controller. What we collect, analytics, advertising holds and your choices.
 - [Disclaimer](https://bigcatwise.com/disclaimer.html): BigCatWise disclaimer: educational information only, not veterinary, medical or safety advice, no warranty, plus our advertising and affiliate disclosure.
 - [Copyright and takedown](https://bigcatwise.com/copyright.html): BigCatWise copyright notice, image credits, AI generated image labelling and how to send a DMCA or other takedown notice to Joshua Israel Ventures LLC.
 - [Corrections policy](https://bigcatwise.com/corrections.html): How BigCatWise handles errors: how to report a mistake, how we check it against sources, and how we correct pages and note the date.

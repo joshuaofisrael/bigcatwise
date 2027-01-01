@@ -20,10 +20,15 @@ SITE = "BigCatWise"
 LEGAL = "Joshua Israel Ventures LLC"
 INDEXNOW_KEY = "ae0cfa5bdd787ac71a16b2a7f4e0107d"
 CF_BEACON_TOKEN = "6b018b7e4d3e4a4cb75ba8fb4a680c46"      # Cloudflare Web Analytics site token; leave empty until issued
-ADSENSE_ID = "ca-pub-5681559774142917"
+ADSENSE_ID = "ca-pub-5681559774142917"  # kept for restore; LEGAL_HOLD_ADSENSE gates all AdSense/personalized ad code
 GSC_TOKEN = "2F1VFGs8_miZpH24IQ4s5HMDbRBVf1ToSahl87wllWQ"            # Google Search Console HTML tag content value; leave empty until issued
 TODAY = "2026-10-08"
 OG_IMAGE = BASE_URL + "og.png"
+
+# Legal-gate holds (animal site / COPPA-audience caution, 2027-01). Reversible flags; IDs stay in-repo.
+LEGAL_HOLD_GA4 = True          # do not load gtag/GA4 or consent banner; keep ID below for restore
+LEGAL_HOLD_ADSENSE = True      # do not emit AdSense; ads.txt stays empty while held
+LEGAL_HOLD_CONTACT_FORM = True # no FormSubmit / child-reachable PII form until counsel review
 
 NAV = [("index.html", "Home"), ("lion.html", "Lion"), ("tiger.html", "Tiger"), ("leopard.html", "Leopard"),
        ("jaguar.html", "Jaguar"), ("cheetah.html", "Cheetah"), ("snow-leopard.html", "Snow Leopard"),
@@ -60,12 +65,15 @@ def beacon():
             "data-cf-beacon='{\"token\": \"%s\"}'></script><!-- End Cloudflare Web Analytics -->" % CF_BEACON_TOKEN)
 
 def footer(rel):
+    # Cookie settings: while GA4/AdSense are held, point at the privacy analytics section (no consent dialog).
+    cookie = ('<a href="/privacy.html#analytics">Cookie settings</a>' if LEGAL_HOLD_GA4
+              else '<a href="/privacy.html#google-analytics" data-consent-open>Cookie settings</a>')
     return ('<footer><section class="contact-us" aria-labelledby="contact-us"><h2 id="contact-us">Contact us</h2>'
             '<p>Questions, corrections or suggestions? Use our <a href="%scontact.html">contact form</a>.</p></section>' % rel +
             '<p>%s: original educational content about lions, tigers, leopards, jaguars, cheetahs and snow leopards. Text and drawings are original; photos are credited on our photo credits page, and some are AI generated.</p>'
             '<p class="flinks"><a href="%sterms.html">Terms of use</a> | <a href="%sprivacy.html">Privacy</a> | <a href="%sdisclaimer.html">Disclaimer</a> | '
             '<a href="%sdisclaimer.html#affiliate">Advertising disclosure</a> | <a href="%scopyright.html">Copyright and takedown</a> | <a href="%scorrections.html">Corrections</a> | '
-            '<a href="%scontact.html">Contact</a> | <a href="%sabout.html">About</a> | <a href="%scredits/">Photo credits</a> | <a href="%simage-policy/">Image policy</a> | <a href="/privacy.html#google-analytics" data-consent-open>Cookie settings</a></p></footer>') % (SITE, rel, rel, rel, rel, rel, rel, rel, rel, rel, rel)
+            '<a href="%scontact.html">Contact</a> | <a href="%sabout.html">About</a> | <a href="%scredits/">Photo credits</a> | <a href="%simage-policy/">Image policy</a> | %s</p></footer>') % (SITE, rel, rel, rel, rel, rel, rel, rel, rel, rel, rel, cookie)
 
 def header(rel, current):
     links = []
@@ -121,13 +129,16 @@ def render(p):
     canon = url_for(p.path)
     head = ['<!doctype html><html lang="en"><head><meta charset="utf-8">',
             '<meta name="viewport" content="width=device-width,initial-scale=1">']
-    # Google Consent Mode v2 defaults: denied in EEA/UK/CH, granted elsewhere; set before AdSense. GA4 (GA4_ID, also in /consent.js) is opt-in everywhere.
-    head.append('<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
-                'gtag("consent","default",{ad_storage:"denied",analytics_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",wait_for_update:500,region:%s});'
-                'gtag("consent","default",{ad_storage:"granted",analytics_storage:"granted",ad_user_data:"granted",ad_personalization:"granted"});'
-                '</script><script defer src="/consent.js"></script>' % CONSENT_REGIONS)
-    # gtag.js and gtag config load only from /consent.js after the visitor accepts the opt-in banner (SnakeWise protocol).
-    # AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
+    # Legal hold (animal sites, 2027-01): nonessential GA4/AdSense off sitewide. IDs retained in GA4_ID / ADSENSE_ID / consent.js stub.
+    # Cloudflare Web Analytics beacon (cookieless) remains via beacon() below when CF_BEACON_TOKEN is set.
+    if not LEGAL_HOLD_GA4:
+        # Google Consent Mode v2 defaults: denied in EEA/UK/CH, granted elsewhere; set before AdSense. GA4 is opt-in everywhere.
+        head.append('<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
+                    'gtag("consent","default",{ad_storage:"denied",analytics_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",wait_for_update:500,region:%s});'
+                    'gtag("consent","default",{ad_storage:"granted",analytics_storage:"granted",ad_user_data:"granted",ad_personalization:"granted"});'
+                    '</script><script defer src="/consent.js"></script>' % CONSENT_REGIONS)
+        # gtag.js and gtag config load only from /consent.js after Accept (SnakeWise protocol).
+    # AdSense: LEGAL_HOLD_ADSENSE (and prior 21 Nov 2026 detach). Do not re-add until hold cleared.
     if GSC_TOKEN and p.path == "index.html":
         head.append('<meta name="google-site-verification" content="%s">' % esc(GSC_TOKEN))
     head.append('<title>%s</title><meta name="description" content="%s">' % (esc(p.title), esc(p.description)))
@@ -280,8 +291,8 @@ def main():
     open(os.path.join(ROOT, "robots.txt"), "w").write("\n".join(rb) + "\n")
     # llms.txt
     open(os.path.join(ROOT, "llms.txt"), "w").write(content.llms(BASE_URL))
-    # ads.txt (Google AdSense authorised sellers, exactly one line)
-    open(os.path.join(ROOT, "ads.txt"), "w").write("")  # AdSense detached 21 Nov 2026 until the account is approved (see seo-central/site-seo-rules.md). Do not re-add.
+    # ads.txt kept (file present). Empty while LEGAL_HOLD_ADSENSE / prior AdSense detach; do not invent seller lines here.
+    open(os.path.join(ROOT, "ads.txt"), "w").write("")
     # IndexNow key
     open(os.path.join(ROOT, INDEXNOW_KEY + ".txt"), "w").write(INDEXNOW_KEY)
     print("built %d pages, %d sitemap urls" % (len(PAGES), len(urls) + 1))

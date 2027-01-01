@@ -88,7 +88,7 @@ def approved(rel, sha):
 def main(argv):
     noq = "--no-queue" in argv; paths = [a for a in argv if not a.startswith("--")]
     if not paths:
-        paths = sorted(f for f in glob.glob(ROOT + "/**/*.html", recursive=True) if "/_build/" not in f and "/outreach/" not in f)
+        paths = sorted(f for f in glob.glob(ROOT + "/**/*.html", recursive=True) if "/_build/" not in f and "/outreach/" not in f and "/_legal_hold/" not in f)
     imgs = licensed_images()
     holds = json.load(open(HOLDS)) if os.path.exists(HOLDS) else {}
     seen = set()

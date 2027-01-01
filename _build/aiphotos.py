@@ -165,10 +165,15 @@ def related_reads_html(items, rel="", heading="Keep reading", limit=4):
     for name, url in items:
         if len(cards) >= limit:
             break
+        path = url.split("#", 1)[0]
         thumb = _thumb_for_href(url, rel)
         if not thumb:
             continue
-        cards.append('<a class="read" href="%s%s">%s<span>%s</span></a>' % (rel, url, thumb, html.escape(name)))
+        # In-context AI label when the card uses an AI illustration (legal-gate: label AI clearly).
+        is_ai = path in AI or (path in TILE_THUMBS and TILE_THUMBS[path].startswith("ai-"))
+        label = ' <span class="ailabel">AI-generated image.</span>' if is_ai else ""
+        policy = ' <a href="/image-policy/" class="image-policy-link">Image policy</a>' if is_ai else ""
+        cards.append('<a class="read" href="%s%s">%s<span>%s</span></a>%s%s' % (rel, url, thumb, html.escape(name), label, policy))
     if len(cards) < 3:
         return ""
     return ('<aside class="card reads" aria-label="%s"><h2>%s</h2><div class="reads-grid">%s</div></aside>'

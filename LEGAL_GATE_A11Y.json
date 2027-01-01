@@ -1,0 +1,23 @@
+[
+  {
+    "url": "http://127.0.0.1:8765/",
+    "ok": true,
+    "violations": [],
+    "passes": 21,
+    "incomplete": 1
+  },
+  {
+    "url": "http://127.0.0.1:8765/games/",
+    "ok": true,
+    "violations": [],
+    "passes": 19,
+    "incomplete": 1
+  },
+  {
+    "url": "http://127.0.0.1:8765/teachers/",
+    "ok": true,
+    "violations": [],
+    "passes": 21,
+    "incomplete": 1
+  }
+]
